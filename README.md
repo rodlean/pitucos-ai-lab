@@ -15,4 +15,4 @@ Laboratório prático de engenharia de IA, validação de dados e automação ap
 
 1. Ative o ambiente virtual na raiz do projeto:
    ```bash
-   .venv/Scripts/activate﻿# Pitucos AI Lab
+   .venv/Scripts/activate
