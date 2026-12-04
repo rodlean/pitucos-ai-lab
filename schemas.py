@@ -2,6 +2,19 @@ from typing import Literal
 from pydantic import BaseModel, Field
 
 
+SaborPetisco = Literal["banana", "beterraba", "cenoura", "coco", "maracuja"]
+FormatoPetisco = Literal["classico", "treino", "palito"]
+PorteCao = Literal["pequeno", "medio", "grande"]
+
+
+class ProdutoCatalogo(BaseModel):
+    nome: str
+    sabor: SaborPetisco
+    formato: FormatoPetisco
+    descricao: str
+    portes_indicados: list[PorteCao]
+
+
 class CaoEntrada(BaseModel):
     nome_cao: str = Field(..., min_length=1, max_length=60, description="Nome do cachorro")
     peso_kg: float = Field(
@@ -10,7 +23,7 @@ class CaoEntrada(BaseModel):
         le=100,
         description="Peso em kg (maior que 0 e até 100 kg)",
     )
-    porte: Literal["pequeno", "medio", "grande"] = Field(
+    porte: PorteCao = Field(
         ...,
         description="Porte do cão para orientar sugestões",
     )
