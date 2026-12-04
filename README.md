@@ -11,8 +11,12 @@ Laboratório prático de engenharia de IA, validação de dados e automação ap
   - `requirements.txt` — dependências do projeto
   - `.gitignore` — exclusão de ambientes virtuais (`.venv/`), cache (`__pycache__/`) e arquivos sensíveis
 
-## Como rodar localmente
 
-1. Ative o ambiente virtual na raiz do projeto:
-   ```bash
-   .venv/Scripts/activate
+## Como rodar a API localmente
+
+1. Abra o terminal na pasta raiz do projeto (`pitucos-ai-lab`).
+2. Inicie o servidor local usando o Uvicorn do ambiente virtual:
+
+   **No PowerShell:**
+   ```powershell
+   .\.venv\Scripts\uvicorn main:app --reload
