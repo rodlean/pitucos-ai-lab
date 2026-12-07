@@ -2,3 +2,12 @@
 __pycache__/
 *.pyc
 .env
+
+# Ambientes e segredos
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dados locais brutos (CSVs do Search Console / Keyword Planner)
+agents/blog_writer/data/*.csv
