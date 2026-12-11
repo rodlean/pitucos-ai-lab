@@ -47,3 +47,17 @@ class BlogPostDraft(BaseModel):
         default_factory=list,
         description="3 a 6 palavras-chave/tags relacionadas ao tema.",
     )
+    featured_image_alt: str = Field(
+        ...,
+        min_length=20,
+        max_length=160,
+        description="Texto alternativo em português da foto de capa, descritivo e sem clickbait.",
+    )
+    featured_image_prompt: str = Field(
+        ...,
+        min_length=40,
+        max_length=800,
+        description=(
+            "Prompt em inglês para uma foto realista de capa, sem texto, logotipo ou marca d'água na imagem."
+        ),
+    )

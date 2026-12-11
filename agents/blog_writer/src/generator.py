@@ -1,3 +1,4 @@
+import base64
 import os
 from dotenv import load_dotenv
 from google import genai
@@ -8,6 +9,7 @@ from agents.blog_writer.src.schemas import BlogPostDraft
 load_dotenv()
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
+DEFAULT_IMAGE_MODEL = "gemini-3.1-flash-image"
 
 SYSTEM_INSTRUCTION = """
 You are a senior SEO content strategist and veterinary nutrition copywriter for a natural pet care brand in Brazil.
@@ -70,6 +72,8 @@ Requirements:
 - Include practical examples, clear bullet points, and a well-developed FAQ section (3 to 5 real questions).
 - Fill `suggested_categories` with 1 to 3 short Brazilian Portuguese category names and `suggested_tags` with 3 to 6 tags.
   Prefer names that already fit a natural pet-care blog: Alimentação Natural, Saúde, Comportamento, Bem-estar, Cães, Gatos.
+- Fill `featured_image_alt` with a concrete description of the cover photo in grammatically correct Brazilian Portuguese (pt-BR), with standard spelling and no typos. Use real words only (write "mordiscando", never a misspelling such as "mordiskando").
+- Fill `featured_image_prompt` with only the visual scene, in English: one photorealistic photo of a healthy dog or cat in a calm, natural scene related to the topic. Do not mention aspect ratio, frame size, resolution, or format (no "16:9", "16 ratio", or similar). Do not ask for text, logos, watermarks, or medical procedures in the image.
 - Return strictly valid JSON matching the requested schema.
 """.strip()
 
@@ -88,6 +92,45 @@ Requirements:
         raise RuntimeError("Gemini API returned an empty response.")
 
     return BlogPostDraft.model_validate_json(response.text)
+
+
+def _image_bytes(data: bytes | str) -> bytes:
+    if isinstance(data, bytes):
+        return data
+    return base64.b64decode(data)
+
+
+def generate_featured_image(prompt: str, model_name: str | None = None) -> tuple[bytes, str]:
+    """Generate a 16:9 cover photo and return its bytes plus MIME type."""
+    client = _get_genai_client()
+    image_model = model_name or os.getenv("GEMINI_IMAGE_MODEL") or DEFAULT_IMAGE_MODEL
+    scene = prompt.strip()
+    if not scene:
+        raise ValueError("O prompt da imagem destacada está vazio.")
+
+    response = client.models.generate_content(
+        model=image_model,
+        contents=(
+            "Photorealistic editorial photograph for a Brazilian natural pet-care blog. "
+            "One healthy dog or cat, natural light, calm scene. "
+            "No text, letters, watermark, logo, collage, or medical procedure. "
+            f"Scene: {scene}"
+        ),
+        config=types.GenerateContentConfig(
+            response_modalities=["IMAGE"],
+            image_config=types.ImageConfig(aspect_ratio="16:9"),
+        ),
+    )
+
+    parts = []
+    if response.candidates and response.candidates[0].content:
+        parts = response.candidates[0].content.parts or []
+    for part in parts:
+        blob = part.inline_data
+        if blob and blob.data:
+            return _image_bytes(blob.data), blob.mime_type or "image/png"
+
+    raise RuntimeError("Gemini não retornou uma imagem destacada.")
 
 
 if __name__ == "__main__":
