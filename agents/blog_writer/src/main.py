@@ -38,7 +38,7 @@ def main() -> None:
 
     topic = (args.topic or input("Tema do artigo: ")).strip()
     target_keyword = (args.keyword or input("Palavra-chave principal: ")).strip()
-    secondary_raw = args.secondary if args.topic else input(
+    secondary_raw = args.secondary or input(
         "Palavras-chave secundárias (separadas por vírgula, opcional): "
     )
     secondary_keywords = [kw.strip() for kw in secondary_raw.split(",") if kw.strip()]
@@ -57,6 +57,8 @@ def main() -> None:
     print(f"Slug: {draft.slug}")
     print(f"Meta Description: {draft.meta_description}")
     print(f"FAQs geradas: {len(draft.faq)}")
+    print(f"Categorias sugeridas: {', '.join(draft.suggested_categories) or '(nenhuma)'}")
+    print(f"Tags sugeridas: {', '.join(draft.suggested_tags) or '(nenhuma)'}")
 
     if args.dry_run:
         print("\n[Modo --dry-run] Rascunho não enviado ao WordPress.")
@@ -64,7 +66,11 @@ def main() -> None:
 
     print("\n[2/2] Enviando rascunho para o WordPress...")
     created = create_draft_post(draft, status="draft")
-    print(f"Sucesso! Rascunho criado no WordPress — ID: {created.get('id')} | Link: {created.get('link')}")
+    print(
+        "Sucesso! Rascunho criado no WordPress — "
+        f"ID: {created.get('id')} | Link: {created.get('link')} | "
+        f"Categorias: {created.get('categories')} | Tags: {created.get('tags')}"
+    )
 
 
 if __name__ == "__main__":

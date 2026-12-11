@@ -1,4 +1,6 @@
 import os
+import re
+import unicodedata
 from html import escape
 from urllib.parse import urljoin
 
@@ -48,6 +50,102 @@ def _build_full_html(draft: BlogPostDraft) -> str:
     return "\n\n".join(parts)
 
 
+def _slugify_term(name: str) -> str:
+    """Build a WordPress-like slug so existing terms are reused across accents."""
+    normalized = unicodedata.normalize("NFKD", name)
+    ascii_name = normalized.encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", ascii_name.casefold()).strip("-")
+
+
+def _unique_term_names(names: list[str]) -> list[str]:
+    """Drop blanks and repeated names, keeping the first spelling."""
+    unique: list[str] = []
+    seen: set[str] = set()
+    for raw in names:
+        name = " ".join(raw.split())
+        key = name.casefold()
+        if not name or key in seen:
+            continue
+        seen.add(key)
+        unique.append(name)
+    return unique
+
+
+def _wp_request(
+    method: str,
+    endpoint: str,
+    auth: tuple[str, str],
+    *,
+    params: dict | None = None,
+    json: dict | None = None,
+) -> requests.Response:
+    response = requests.request(
+        method,
+        endpoint,
+        params=params,
+        json=json,
+        auth=auth,
+        timeout=30,
+    )
+    return response
+
+
+def _find_term_id(
+    endpoint: str,
+    name: str,
+    auth: tuple[str, str],
+) -> int | None:
+    """Return the ID of a category or tag that already matches this name."""
+    slug = _slugify_term(name)
+    if slug:
+        by_slug = _wp_request("GET", endpoint, auth, params={"slug": slug})
+        by_slug.raise_for_status()
+        matches = by_slug.json()
+        if matches:
+            return int(matches[0]["id"])
+
+    by_name = _wp_request("GET", endpoint, auth, params={"search": name, "per_page": 100})
+    by_name.raise_for_status()
+    target = name.casefold()
+    for term in by_name.json():
+        if str(term.get("name", "")).strip().casefold() == target:
+            return int(term["id"])
+    return None
+
+
+def _create_term(endpoint: str, name: str, auth: tuple[str, str]) -> int:
+    """Create a taxonomy term, reusing it when WordPress reports it already exists."""
+    response = _wp_request("POST", endpoint, auth, json={"name": name})
+    if response.status_code == 400:
+        body = response.json()
+        term_id = (body.get("data") or {}).get("term_id")
+        if body.get("code") == "term_exists" and term_id:
+            return int(term_id)
+    response.raise_for_status()
+    return int(response.json()["id"])
+
+
+def _resolve_term_ids(
+    wp_url: str,
+    auth: tuple[str, str],
+    rest_base: str,
+    names: list[str],
+) -> list[int]:
+    """Map suggested names to WordPress IDs, creating any term that is missing."""
+    label = {"categories": "categoria", "tags": "tag"}.get(rest_base, rest_base)
+    endpoint = urljoin(f"{wp_url}/", f"wp-json/wp/v2/{rest_base}")
+    ids: list[int] = []
+    for name in _unique_term_names(names):
+        term_id = _find_term_id(endpoint, name, auth)
+        if term_id is None:
+            term_id = _create_term(endpoint, name, auth)
+            print(f"  + {label} criada: {name} (ID {term_id})")
+        else:
+            print(f"  = {label} existente: {name} (ID {term_id})")
+        ids.append(term_id)
+    return ids
+
+
 def create_draft_post(draft: BlogPostDraft, status: str = "draft") -> dict:
     """Create a post (default: draft) in WordPress via the REST API.
 
@@ -61,6 +159,10 @@ def create_draft_post(draft: BlogPostDraft, status: str = "draft") -> dict:
     wp_url, wp_user, wp_app_password = _get_wp_config()
     endpoint = urljoin(f"{wp_url}/", "wp-json/wp/v2/posts")
 
+    auth = (wp_user, wp_app_password)
+    category_ids = _resolve_term_ids(wp_url, auth, "categories", draft.suggested_categories)
+    tag_ids = _resolve_term_ids(wp_url, auth, "tags", draft.suggested_tags)
+
     payload = {
         "title": draft.seo_title,
         "slug": draft.slug,
@@ -68,13 +170,12 @@ def create_draft_post(draft: BlogPostDraft, status: str = "draft") -> dict:
         "excerpt": draft.meta_description,
         "status": status,
     }
+    if category_ids:
+        payload["categories"] = category_ids
+    if tag_ids:
+        payload["tags"] = tag_ids
 
-    response = requests.post(
-        endpoint,
-        json=payload,
-        auth=(wp_user, wp_app_password),
-        timeout=30,
-    )
+    response = _wp_request("POST", endpoint, auth, json=payload)
     response.raise_for_status()
     return response.json()
 

@@ -68,6 +68,8 @@ Create a complete, well-structured SEO blog post in Brazilian Portuguese (pt-BR)
 Requirements:
 - Naturally integrate the primary keyword into the `seo_title`, `slug`, `meta_description`, first paragraph, and at least one <h2> subheading.
 - Include practical examples, clear bullet points, and a well-developed FAQ section (3 to 5 real questions).
+- Fill `suggested_categories` with 1 to 3 short Brazilian Portuguese category names and `suggested_tags` with 3 to 6 tags.
+  Prefer names that already fit a natural pet-care blog: Alimentação Natural, Saúde, Comportamento, Bem-estar, Cães, Gatos.
 - Return strictly valid JSON matching the requested schema.
 """.strip()
 
