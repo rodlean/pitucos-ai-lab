@@ -1,3 +1,5 @@
+import html
+import json
 import os
 import re
 import unicodedata
@@ -185,6 +187,43 @@ def _upload_featured_image(
     details.raise_for_status()
     print(f"  + imagem destacada enviada: {filename} (ID {media_id})")
     return media_id
+
+
+def _clean_schema_text(value: str) -> str:
+    """Strip HTML tags and decode entities for plain-text JSON-LD fields."""
+    no_tags = re.sub(r"<[^>]+>", " ", value or "")
+    unescaped = html.unescape(no_tags)
+    return re.sub(r"\s+", " ", unescaped).strip()
+
+
+def _build_faq_schema_script(faq_items: list) -> str:
+    """Build a JSON-LD FAQPage script block from generated FAQ items."""
+    main_entity = []
+    for item in faq_items or []:
+        question = _clean_schema_text(getattr(item, "question", "") if not isinstance(item, dict) else item.get("question", ""))
+        answer = _clean_schema_text(getattr(item, "answer", "") if not isinstance(item, dict) else item.get("answer", ""))
+        if question and answer:
+            main_entity.append(
+                {
+                    "@type": "Question",
+                    "name": question,
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": answer,
+                    },
+                }
+            )
+
+    if not main_entity:
+        return ""
+
+    schema_data = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": main_entity,
+    }
+    json_payload = json.dumps(schema_data, ensure_ascii=False, indent=2).replace("</", "<\/")
+    return f'\n<script type="application/ld+json">\n{json_payload}\n</script>'
 
 
 def create_draft_post(

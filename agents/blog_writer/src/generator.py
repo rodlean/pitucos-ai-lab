@@ -1,3 +1,4 @@
+import requests
 import base64
 import os
 from dotenv import load_dotenv
@@ -9,7 +10,7 @@ from agents.blog_writer.src.schemas import BlogPostDraft
 load_dotenv()
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
-DEFAULT_IMAGE_MODEL = "gemini-3.1-flash-image"
+DEFAULT_IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 
 SYSTEM_INSTRUCTION = """
 You are a senior SEO content strategist and veterinary nutrition copywriter for a natural pet care brand in Brazil.
@@ -100,37 +101,74 @@ def _image_bytes(data: bytes | str) -> bytes:
     return base64.b64decode(data)
 
 
-def generate_featured_image(prompt: str, model_name: str | None = None) -> tuple[bytes, str]:
-    """Generate a 16:9 cover photo and return its bytes plus MIME type."""
-    client = _get_genai_client()
-    image_model = model_name or os.getenv("GEMINI_IMAGE_MODEL") or DEFAULT_IMAGE_MODEL
+def generate_featured_image(prompt: str, model_name: str | None = None) -> tuple[bytes, str] | None:
+    """Generate a cover photo via Cloudflare Workers AI and return (bytes, mime_type) or None on failure."""
     scene = prompt.strip()
     if not scene:
-        raise ValueError("O prompt da imagem destacada está vazio.")
+        print("[Aviso] Prompt da imagem destacada vazio. Seguindo sem imagem destacada.")
+        return None
 
-    response = client.models.generate_content(
-        model=image_model,
-        contents=(
+    account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    api_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+    image_model = (model_name or os.getenv("CLOUDFLARE_IMAGE_MODEL") or DEFAULT_IMAGE_MODEL).strip()
+
+    if not account_id or not api_token:
+        print("[Aviso] CLOUDFLARE_ACCOUNT_ID ou CLOUDFLARE_API_TOKEN nao configurados. Seguindo sem imagem destacada.")
+        return None
+
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{image_model}"
+    headers = {
+        "Authorization": f"Bearer {api_token}",
+        "Content-Type": "application/json",
+    }
+    payload = {
+        "prompt": (
             "Photorealistic editorial photograph for a Brazilian natural pet-care blog. "
             "One healthy dog or cat, natural light, calm scene. "
             "No text, letters, watermark, logo, collage, or medical procedure. "
             f"Scene: {scene}"
-        ),
-        config=types.GenerateContentConfig(
-            response_modalities=["IMAGE"],
-            image_config=types.ImageConfig(aspect_ratio="16:9"),
-        ),
-    )
+        )
+    }
 
-    parts = []
-    if response.candidates and response.candidates[0].content:
-        parts = response.candidates[0].content.parts or []
-    for part in parts:
-        blob = part.inline_data
-        if blob and blob.data:
-            return _image_bytes(blob.data), blob.mime_type or "image/png"
+    try:
+        resp = requests.post(url, headers=headers, json=payload, timeout=90)
+        resp.raise_for_status()
 
-    raise RuntimeError("Gemini não retornou uma imagem destacada.")
+        content_type = resp.headers.get("Content-Type", "").lower().split(";")[0].strip()
+        image_bytes: bytes | None = None
+        mime_type = "image/jpeg"
+
+        if content_type == "application/json":
+            data = resp.json()
+            result = data.get("result") if isinstance(data, dict) else None
+            b64_img = None
+            if isinstance(result, dict) and result.get("image"):
+                b64_img = result["image"]
+            elif isinstance(data, dict) and data.get("image"):
+                b64_img = data["image"]
+
+            if b64_img:
+                image_bytes = base64.b64decode(b64_img)
+                if image_bytes.startswith(b"\x89PNG"):
+                    mime_type = "image/png"
+                elif image_bytes.startswith(b"RIFF") and b"WEBP" in image_bytes[:16]:
+                    mime_type = "image/webp"
+                else:
+                    mime_type = "image/jpeg"
+        else:
+            image_bytes = resp.content
+            if content_type.startswith("image/"):
+                mime_type = content_type
+
+        if not image_bytes:
+            print("[Aviso] Resposta do Cloudflare Workers AI nao veio com imagem. Seguindo sem imagem destacada.")
+            return None
+
+        return (image_bytes, mime_type)
+
+    except Exception as exc:
+        print(f"[Aviso] Falha ao gerar imagem no Cloudflare Workers AI ({exc}). Seguindo sem imagem destacada.")
+        return None
 
 
 if __name__ == "__main__":
