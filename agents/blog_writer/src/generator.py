@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+from agents.blog_writer.src.product_catalog import format_catalog_for_prompt
 from agents.blog_writer.src.schemas import BlogPostDraft
 
 load_dotenv()
@@ -25,6 +26,27 @@ Editorial Guidelines:
    Do NOT include <h1>, <html>, <head>, or <body> tags.
 5. Keep paragraphs concise (2 to 4 sentences) for mobile readability and ad placement flow.
 6. Ensure every piece of advice prioritizes pet safety and recommends consulting a veterinarian for specific health conditions.
+
+Internal Linking Rules (AdSense-safe & reader-first):
+- Prioritize helpful, objective pet-care information and high reader retention for Google AdSense.
+- Include internal links to store products ONLY when there is a genuine, natural contextual match.
+- If a topic does not naturally call for a product, include ZERO product links.
+- When relevant, use at most 1 to 2 natural links in the whole article with descriptive Portuguese anchor text (never 'clique aqui' or 'compre agora'), without repeating the same URL.
+- Only use URLs from this list:
+- Limpa Patas Pitucos (110ml / 30ml / Kit) | URL: https://amordepitucos.com.br/product/limpa-patas-pitucos/ | Quando faz sentido: higiene das patas após passeios, barro ou asfalto; nunca forçar se o tema não falar de patas ou limpeza pós-passeio
+- FreshWood — Mordedor natural de madeira de café | URL: https://amordepitucos.com.br/product/freshwood-mordedor-natural-de-madeira-de-cafe/ | Quando faz sentido: necessidade natural de roer/mastigar de cães, enriquecimento ambiental e desgaste saudável de mordida
+- ZenWood — Mordedor natural de madeira de café | URL: https://amordepitucos.com.br/product/zenwood-mordedor-natural-de-madeira-de-cafe/ | Quando faz sentido: mastigação relaxante e rotina tranquila para cães que gostam de roer
+- Spray Passeio Natural | URL: https://amordepitucos.com.br/product/spray-passeio-natural/ | Quando faz sentido: rotina de passeios ao ar livre e cuidado diário durante saídas com o pet
+- Roll on Cão Sereno / Cão em Equilíbrio | URL: https://amordepitucos.com.br/product/roll-on-calma-para-caes/ | Quando faz sentido: aromaterapia complementar em momentos de agitação, mudanças de rotina ou busca por calma no ambiente
+- Spray de Ambiente Cão Sereno / Cão em Equilíbrio | URL: https://amordepitucos.com.br/product/spray-de-ambiente-cao-sereno/ | Quando faz sentido: ambientação e conforto sensorial do espaço onde o cão descansa ou convive
+- Balm Hidratante de Patinhas | URL: https://amordepitucos.com.br/product/balm-pomada-creme-hidrante-de-patinhas-cachorro-oleos-essenciais-copaiba-lavanda-manteiga-karite-manga-caes-gatos-pode-lamber/ | Quando faz sentido: coxins ressecados, asfalto quente ou piso abrasivo que exigem hidratação das almofadinhas das patas
+- Balm Hidratante de Focinho | URL: https://amordepitucos.com.br/product/balm-hidratante-de-focinho/ | Quando faz sentido: ressecamento do focinho em cães ou gatos
+- Spray Restaurador Natural | URL: https://amordepitucos.com.br/product/cura-pet-spray-restaurador-natural/ | Quando faz sentido: cuidados naturais complementares de pele (sem substituir avaliação veterinária em feridas ou lesões)
+- Shampoo a Seco (Refrescante / Suave) | URL: https://amordepitucos.com.br/product/shampoo-a-seco-antiqueda-e-fortificante/ | Quando faz sentido: higiene rápida do pelo entre banhos tradicionais ou quando o banho com água não é imediato
+- Produto de Limpeza Hipoalergênico (Multiuso / Eliminador de Odor) | URL: https://amordepitucos.com.br/product/produto-de-limpeza-hipoalergenico-eliminador-de-odor/ | Quando faz sentido: limpeza do ambiente da casa, pisos e controle de odores onde o pet circula
+- Comedouro Elevado Pitucos | URL: https://amordepitucos.com.br/product/comedouro-elevado-pitucos-p/ | Quando faz sentido: postura durante a alimentação e conforto ao comer
+- Gravetos de Catnip (Matatabi) | URL: https://amordepitucos.com.br/product/gravetos-de-catnip-matatabi/ | Quando faz sentido: estímulo, brincadeira e enriquecimento ambiental para gatos
+- Petiscos Naturais e de Treino (Banana c/ Aveia, Cenoura c/ Alecrim, Beterraba c/ Salsa, Coco c/ Iogurte, Maracujá c/ Camomila, Anchovinha Crocante) | URL: https://amordepitucos.com.br/product/box-petiscos-treino-140g-4-unidades-treinamento/ | Quando faz sentido: reforço positivo, adestramento, rotina de recompensas ou alimentação natural complementar
 """.strip()
 
 
