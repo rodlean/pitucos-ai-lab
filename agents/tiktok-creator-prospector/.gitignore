@@ -1,0 +1,7 @@
+﻿data/state/browser_profile/
+data/raw/*.json
+data/raw/*.txt
+data/processed/
+__pycache__/
+*.pyc
+.env
