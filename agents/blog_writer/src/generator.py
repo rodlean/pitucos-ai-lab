@@ -1,5 +1,6 @@
 import requests
 import base64
+import json
 import os
 from dotenv import load_dotenv
 from google import genai
@@ -60,6 +61,14 @@ def _get_genai_client() -> genai.Client:
     return genai.Client(api_key=api_key)
 
 
+def _trim_to_max_chars(text: str, max_len: int) -> str:
+    cleaned = " ".join(text.split()).strip()
+    if len(cleaned) <= max_len:
+        return cleaned
+    cut = cleaned[:max_len].rsplit(" ", 1)[0].strip()
+    return cut or cleaned[:max_len].strip()
+
+
 def generate_blog_post(
     topic: str,
     target_keyword: str,
@@ -98,6 +107,8 @@ Requirements:
 - Fill `featured_image_alt` with a concrete description of the cover photo in grammatically correct Brazilian Portuguese (pt-BR), with standard spelling and no typos. Use real words only (write "mordiscando", never a misspelling such as "mordiskando").
 - Fill `featured_image_prompt` with only the visual scene, in English: one photorealistic photo of a healthy dog or cat in a calm, natural scene related to the topic. Do not mention aspect ratio, frame size, resolution, or format (no "16:9", "16 ratio", or similar). Do not ask for text, logos, watermarks, or medical procedures in the image.
 - Return strictly valid JSON matching the requested schema.
+- Aim naturally for 50 to 60 characters for `seo_title` whenever possible, without ever sacrificing clarity, search intent, or title quality (hard maximum of 85 characters).
+- Keep `meta_description` concise and compelling, strictly within 165 characters.
 """.strip()
 
     response = client.models.generate_content(
@@ -114,7 +125,13 @@ Requirements:
     if not response.text:
         raise RuntimeError("Gemini API returned an empty response.")
 
-    return BlogPostDraft.model_validate_json(response.text)
+    raw_data = json.loads(response.text)
+    if isinstance(raw_data.get("seo_title"), str):
+        raw_data["seo_title"] = _trim_to_max_chars(raw_data["seo_title"], 85)
+    if isinstance(raw_data.get("meta_description"), str):
+        raw_data["meta_description"] = _trim_to_max_chars(raw_data["meta_description"], 165)
+
+    return BlogPostDraft.model_validate(raw_data)
 
 
 def _image_bytes(data: bytes | str) -> bytes:

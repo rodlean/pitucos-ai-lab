@@ -10,7 +10,7 @@ class BlogPostDraft(BaseModel):
     seo_title: str = Field(
         ...,
         min_length=25,
-        max_length=75,
+        max_length=85,
         description="Título principal focado em intenção de busca e clareza, evitando clickbait exagerado.",
     )
     slug: str = Field(
