@@ -188,26 +188,37 @@ def process_single_item(
     try:
         featured_image = generate_featured_image(draft.featured_image_prompt)
     except Exception as exc:
-        print(f"[Aviso] Falha ao gerar imagem destacada, seguindo sem ela: {exc}")
+        print(f"[Aviso] Falha ao gerar imagem destacada: {exc}")
 
-    action_label = f"Agendando post para {publish_date}" if publish_date else "Enviando rascunho"
+    has_featured_image = bool(featured_image)
+    effective_publish_date = publish_date if has_featured_image else None
+    target_status = "future" if effective_publish_date else "draft"
+
+    if publish_date and not has_featured_image:
+        print("[Aviso] Imagem destacada indisponível; salvando como rascunho (draft) em vez de agendar.")
+
+    action_label = (
+        f"Agendando post para {effective_publish_date}"
+        if target_status == "future"
+        else "Enviando rascunho"
+    )
     print(f"\n[3/3] {action_label} no WordPress...")
     created = create_draft_post(
         draft,
-        status="future" if publish_date else "draft",
+        status=target_status,
         featured_image=featured_image,
-        publish_date=publish_date,
+        publish_date=effective_publish_date,
     )
     post_id = str(created.get("id", ""))
     post_link = str(created.get("link", ""))
-    post_status = str(created.get("status", "future" if publish_date else "draft"))
-    sched_info = f" | Agendado para: {publish_date}" if publish_date else ""
+    post_status = str(created.get("status", target_status))
+    sched_info = f" | Agendado para: {effective_publish_date}" if effective_publish_date else ""
     print(
         f"Sucesso! Post ({post_status}) no WordPress — ID: {post_id}{sched_info} | Link: {post_link}"
     )
     return {
         "status": post_status,
-        "scheduled_for": publish_date or "",
+        "scheduled_for": effective_publish_date or "",
         "seo_title": draft.seo_title,
         "wp_post_id": post_id,
         "wp_link": post_link,

@@ -56,6 +56,15 @@ System and prompt instructions live in `plan_topics.py` and `generator.py`:
 ```powershell
 .\.venv\Scripts\python.exe -m agents.blog_writer.src.main --topic "Cachorro pode comer pitaya? Tipos e cuidados" --keyword "cachorro pode comer pitaya" --secondary "pode dar pitaya para cachorro,pitaya cachorro pode comer,frutas permitidas para cães" --schedule-start "2026-12-27 09:00"
 ```
+### Batch Retry Failed Items (`retry_errors.ps1`)
+
+Automatically retries failed rows from `batch_results.csv`, grouping contiguous topics to preserve the scheduling cadence, shifting past dates forward by `+PastOffsetDays` (default: `10` days), and removing items that succeed from `batch_results.csv`:
+
+```powershell
+.\agents\blog_writer\retry_errors.ps1
+With optional parameters:
+PowerShell
+.\agents\blog_writer\retry_errors.ps1 -PastOffsetDays 10 -IntervalHours 24 -Delay 8
 
 ### Resilience & Troubleshooting
 
@@ -115,6 +124,14 @@ As instruções de sistema e prompt ficam centralizadas em `plan_topics.py` e `g
 ```powershell
 .\.venv\Scripts\python.exe -m agents.blog_writer.src.main --topic "Cachorro pode comer pitaya? Tipos e cuidados" --keyword "cachorro pode comer pitaya" --secondary "pode dar pitaya para cachorro,pitaya cachorro pode comer,frutas permitidas para cães" --schedule-start "2026-12-27 09:00"
 ```
+### Reprocessar falhas em lote (`retry_errors.ps1`)
+
+Reprocessa automaticamente as linhas com erro do `batch_results.csv`, agrupando pautas contíguas para preservar a cadência de agendamento, empurrando datas passadas em `+PastOffsetDays` (padrão: `10` dias) e removendo do `batch_results.csv` os itens que passarem a ter sucesso:
+
+```powershell
+.\agents\blog_writer\retry_errors.ps1
+Com parâmetros opcionais:
+.\agents\blog_writer\retry_errors.ps1 -PastOffsetDays 10 -IntervalHours 24 -Delay 8
 
 ### Resiliência e Solução de Problemas
 
