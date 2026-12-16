@@ -1,6 +1,8 @@
-﻿import csv, sys
+﻿import csv
+import sys
 from datetime import datetime, timedelta
 from pathlib import Path
+
 
 def parse_slot(raw: str):
     raw = (raw or "").strip()

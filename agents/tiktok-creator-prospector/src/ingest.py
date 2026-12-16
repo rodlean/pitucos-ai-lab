@@ -6,7 +6,7 @@ from typing import Any
 from src.schemas import CreatorRawProfile
 
 
-def parse_count_pt_en(raw_value: str | int | float | None) -> int | None:
+def parse_count_pt_en(raw_value: str | float | None) -> int | None:
     if raw_value is None:
         return None
     if isinstance(raw_value, (int, float)):
@@ -47,7 +47,7 @@ def parse_count_pt_en(raw_value: str | int | float | None) -> int | None:
     return int(round(float(match.group(0)) * multiplier))
 
 
-def parse_percentage(raw_value: str | int | float | None) -> float | None:
+def parse_percentage(raw_value: str | float | None) -> float | None:
     if raw_value is None:
         return None
     if isinstance(raw_value, (int, float)):

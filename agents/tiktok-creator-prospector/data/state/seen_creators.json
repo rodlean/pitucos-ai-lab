@@ -1,11 +1,75 @@
 [
   {
-    "handle": "aiko.u_u",
-    "last_seen_at": "2026-12-15T22:18:06.438161Z",
+    "handle": ".by.gio",
+    "last_seen_at": "2026-12-16T21:28:10.779416Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "_anna.luiza09",
+    "last_seen_at": "2026-12-16T21:44:55.270584Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 73.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "achadinhos.dafabii",
+    "last_seen_at": "2026-12-16T21:42:00.423832Z",
     "last_invited_at": null,
     "last_status": "rejected",
     "last_score": 20.0,
     "times_seen": 1
+  },
+  {
+    "handle": "achadinhosbeautychris",
+    "last_seen_at": "2026-12-16T21:42:50.486716Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "achadinhosdadany02",
+    "last_seen_at": "2026-12-16T21:43:44.379952Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "agro.pedroso",
+    "last_seen_at": "2026-12-16T21:30:28.382198Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "agrogestortech",
+    "last_seen_at": "2026-12-16T21:44:59.387598Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "aguadalupefernandez",
+    "last_seen_at": "2026-12-16T21:37:46.031366Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "aiko.u_u",
+    "last_seen_at": "2026-12-16T21:27:19.747708Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 20.0,
+    "times_seen": 2
   },
   {
     "handle": "akarineramires",
@@ -16,44 +80,244 @@
     "times_seen": 1
   },
   {
-    "handle": "ariel_calopsit",
-    "last_seen_at": "2026-12-15T22:19:41.853980Z",
-    "last_invited_at": null,
-    "last_status": "rejected",
-    "last_score": 10.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "avidacompandora",
-    "last_seen_at": "2026-12-15T22:18:45.704107Z",
-    "last_invited_at": null,
-    "last_status": "approved",
-    "last_score": 90.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "bentooshihtzu",
-    "last_seen_at": "2026-12-15T22:19:24.607005Z",
-    "last_invited_at": null,
-    "last_status": "approved",
-    "last_score": 95.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "bia.nand",
-    "last_seen_at": "2026-12-15T22:18:25.970239Z",
+    "handle": "aludmilabeca",
+    "last_seen_at": "2026-12-16T21:37:44.953248Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 85.0,
     "times_seen": 1
   },
   {
-    "handle": "clubepet.br",
-    "last_seen_at": "2026-12-15T22:19:30.775272Z",
+    "handle": "amandapaesferrari",
+    "last_seen_at": "2026-12-16T21:32:58.548086Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "amor_di_patas",
+    "last_seen_at": "2026-12-16T21:28:43.437620Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "amoraezeca",
+    "last_seen_at": "2026-12-16T21:37:19.329772Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 90.0,
     "times_seen": 1
+  },
+  {
+    "handle": "anashoppet",
+    "last_seen_at": "2026-12-16T21:32:02.109828Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "andreia.bedin",
+    "last_seen_at": "2026-12-16T21:30:41.857318Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "annyrecomenda0",
+    "last_seen_at": "2026-12-16T21:38:05.177024Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "anubiapn",
+    "last_seen_at": "2026-12-16T21:42:34.483039Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "apm.carvalho",
+    "last_seen_at": "2026-12-16T21:39:51.336947Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "ariel_calopsit",
+    "last_seen_at": "2026-12-16T21:27:43.761383Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 10.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "armandogustavo790",
+    "last_seen_at": "2026-12-16T21:43:48.914502Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "aumora98",
+    "last_seen_at": "2026-12-16T21:30:59.736785Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "avidacompandora",
+    "last_seen_at": "2026-12-16T21:27:39.563139Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "aylamoraesoficial",
+    "last_seen_at": "2026-12-16T21:43:13.219461Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "bartsalsichinha",
+    "last_seen_at": "2026-12-16T21:32:17.630607Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 92.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "bella.ofertasbr",
+    "last_seen_at": "2026-12-16T21:43:30.959735Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "bentooshihtzu",
+    "last_seen_at": "2026-12-16T21:27:43.761014Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 95.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "beth.gateira",
+    "last_seen_at": "2026-12-16T21:32:53.975284Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "betoschon",
+    "last_seen_at": "2026-12-16T21:31:45.563599Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "bia.nand",
+    "last_seen_at": "2026-12-16T21:27:26.332233Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 85.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "biancateschke",
+    "last_seen_at": "2026-12-16T21:39:32.095529Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "bobejake",
+    "last_seen_at": "2026-12-16T21:45:17.225657Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "brendarossettii",
+    "last_seen_at": "2026-12-16T21:44:20.052202Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "byandressaabonizio",
+    "last_seen_at": "2026-12-16T21:44:02.491008Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Sem sinal de nicho pet/cães nas categorias/contexto (Beauty & Personal Care).",
+    "last_score": null,
+    "times_seen": 1
+  },
+  {
+    "handle": "camila.luisa.sc",
+    "last_seen_at": "2026-12-16T21:36:57.680937Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "canaldeosuperofertas",
+    "last_seen_at": "2026-12-16T21:32:31.371241Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 18.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "cantodasracas",
+    "last_seen_at": "2026-12-16T21:31:18.879826Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "casalsagui",
+    "last_seen_at": "2026-12-16T21:45:12.776573Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "cleo59513",
+    "last_seen_at": "2026-12-16T21:29:55.288743Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 75.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "clubepet.br",
+    "last_seen_at": "2026-12-16T21:27:43.760802Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
   },
   {
     "handle": "clubepipocaepandora",
@@ -61,6 +325,46 @@
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 92.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "criatoriolaia",
+    "last_seen_at": "2026-12-16T21:37:50.634936Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "cristianubrandao",
+    "last_seen_at": "2026-12-16T21:29:11.143925Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "cteleonardobarbosa",
+    "last_seen_at": "2026-12-16T21:37:20.484283Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "d3zyak1",
+    "last_seen_at": "2026-12-16T21:36:56.538487Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 13.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "daiannyluzz",
+    "last_seen_at": "2026-12-16T21:30:09.739757Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
     "times_seen": 1
   },
   {
@@ -72,11 +376,275 @@
     "times_seen": 1
   },
   {
-    "handle": "fofuricescloset",
-    "last_seen_at": "2026-12-15T22:20:30.348591Z",
+    "handle": "danoliveira021",
+    "last_seen_at": "2026-12-16T21:39:45.746589Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "darkrouteshop",
+    "last_seen_at": "2026-12-16T21:41:50.354850Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "dianaandrade116",
+    "last_seen_at": "2026-12-16T21:38:56.931051Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "didishop.oficial",
+    "last_seen_at": "2026-12-16T21:34:57.657598Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "dinaa__cruz",
+    "last_seen_at": "2026-12-16T21:32:35.918018Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "diretorrecomendaoficial",
+    "last_seen_at": "2026-12-16T21:36:02.225026Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "do_0_ao_rancho",
+    "last_seen_at": "2026-12-16T21:44:35.694459Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "donateloemikelangela",
+    "last_seen_at": "2026-12-16T21:35:57.953141Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "dr.rennanviegass",
+    "last_seen_at": "2026-12-16T21:32:25.530041Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "dra.karineramires",
+    "last_seen_at": "2026-12-16T21:41:02.054755Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "drgabrielvet",
+    "last_seen_at": "2026-12-16T21:33:33.311374Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "eaelipeh",
+    "last_seen_at": "2026-12-16T21:41:42.335905Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "eduardolima85609",
+    "last_seen_at": "2026-12-16T21:31:10.265126Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "elaine21010",
+    "last_seen_at": "2026-12-16T21:29:47.227559Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "elite.codornas.am",
+    "last_seen_at": "2026-12-16T21:45:03.635891Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "emerson.top.ofertas",
+    "last_seen_at": "2026-12-16T21:31:08.955699Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "emillyburim",
+    "last_seen_at": "2026-12-16T21:36:24.119615Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "ericaikezilirecomenda",
+    "last_seen_at": "2026-12-16T21:44:29.908566Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "eufeliciolucas",
+    "last_seen_at": "2026-12-16T21:42:14.287104Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "euojoaorocha",
+    "last_seen_at": "2026-12-16T21:29:12.265923Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "eusouamelzoca",
+    "last_seen_at": "2026-12-16T21:32:12.887127Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 92.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "eva.dicas.reais2",
+    "last_seen_at": "2026-12-16T21:36:25.309590Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "familiapets5",
+    "last_seen_at": "2026-12-16T21:38:58.021691Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "familinhadegato",
+    "last_seen_at": "2026-12-16T21:34:35.137048Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "farofices",
+    "last_seen_at": "2026-12-16T21:27:39.562731Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "felipeloboo_",
+    "last_seen_at": "2026-12-16T21:31:44.210909Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "flaviagateira",
+    "last_seen_at": "2026-12-16T21:36:52.044138Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "flaviaprado.shop",
+    "last_seen_at": "2026-12-16T21:31:33.439294Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "fofuricescloset",
+    "last_seen_at": "2026-12-16T21:27:53.839634Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 85.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "fofurinhas336",
+    "last_seen_at": "2026-12-16T21:34:02.266758Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 25.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "gabriel.recomenda.hub",
+    "last_seen_at": "2026-12-16T21:44:48.553130Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "gabrielramostiktokshop",
+    "last_seen_at": "2026-12-16T21:32:30.306374Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "gatilcw",
+    "last_seen_at": "2026-12-16T21:33:52.006071Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "gatinho.loki4",
+    "last_seen_at": "2026-12-16T21:33:26.522139Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
     "times_seen": 1
   },
   {
@@ -88,16 +656,64 @@
     "times_seen": 1
   },
   {
-    "handle": "gatoseaxe",
-    "last_seen_at": "2026-12-15T22:19:37.523273Z",
+    "handle": "gatosdo162",
+    "last_seen_at": "2026-12-16T21:30:37.230890Z",
     "last_invited_at": null,
     "last_status": "rejected",
+    "last_score": 5.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "gatoseaxe",
+    "last_seen_at": "2026-12-16T21:27:43.761120Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
     "last_score": 10.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "guilhermebarbosa951",
+    "last_seen_at": "2026-12-16T21:38:43.190281Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "healthpetshop",
+    "last_seen_at": "2026-12-16T21:33:39.947117Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "helenarossi_1",
+    "last_seen_at": "2026-12-16T21:41:40.548591Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "henriqueindica55",
+    "last_seen_at": "2026-12-16T21:38:34.722376Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
     "times_seen": 1
   },
   {
     "handle": "herbetsilvaofc",
-    "last_seen_at": "2026-12-15T22:19:57.797237Z",
+    "last_seen_at": "2026-12-16T21:27:43.761298Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 15.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "houseshop26",
+    "last_seen_at": "2026-12-16T21:41:13.944013Z",
     "last_invited_at": null,
     "last_status": "rejected",
     "last_score": 15.0,
@@ -105,34 +721,122 @@
   },
   {
     "handle": "ingrid.sdsilva",
-    "last_seen_at": "2026-12-15T22:18:43.758545Z",
+    "last_seen_at": "2026-12-16T21:27:26.332139Z",
     "last_invited_at": null,
-    "last_status": "approved",
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
     "last_score": 90.0,
-    "times_seen": 1
+    "times_seen": 2
   },
   {
-    "handle": "irmaozinhosmiau",
-    "last_seen_at": "2026-12-15T22:18:18.940868Z",
+    "handle": "iristopshop",
+    "last_seen_at": "2026-12-16T21:35:14.884874Z",
     "last_invited_at": null,
     "last_status": "rejected",
     "last_score": 15.0,
     "times_seen": 1
   },
   {
-    "handle": "joaotiktokshop2026",
-    "last_seen_at": "2026-12-15T22:19:22.750871Z",
+    "handle": "irmaozinhosmiau",
+    "last_seen_at": "2026-12-16T21:27:26.332058Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 15.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "isrelenmartins",
+    "last_seen_at": "2026-12-16T21:42:09.501116Z",
     "last_invited_at": null,
     "last_status": "rejected",
-    "last_score": 5.0,
+    "last_score": 10.0,
     "times_seen": 1
   },
   {
-    "handle": "jubienala",
-    "last_seen_at": "2026-12-15T22:20:22.362598Z",
+    "handle": "janaejorgee",
+    "last_seen_at": "2026-12-16T21:36:42.136898Z",
     "last_invited_at": null,
     "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "jandersonsantoss",
+    "last_seen_at": "2026-12-16T21:41:15.524975Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "jessicagazzoni_",
+    "last_seen_at": "2026-12-16T21:39:55.920822Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "jessicapassig308",
+    "last_seen_at": "2026-12-16T21:33:07.754181Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "jhonnybass123",
+    "last_seen_at": "2026-12-16T21:42:38.730111Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "joaotiktokshop2026",
+    "last_seen_at": "2026-12-16T21:27:43.760913Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 5.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "jubienala",
+    "last_seen_at": "2026-12-16T21:27:53.839552Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
     "last_score": 92.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "juma.dasilva",
+    "last_seen_at": "2026-12-16T21:42:59.502528Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "junespitz_",
+    "last_seen_at": "2026-12-16T21:34:01.202282Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "juniordiamonds2026",
+    "last_seen_at": "2026-12-16T21:34:32.797926Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "karolyces",
+    "last_seen_at": "2026-12-16T21:28:49.222342Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
     "times_seen": 1
   },
   {
@@ -144,20 +848,52 @@
     "times_seen": 1
   },
   {
+    "handle": "leandrofrancowskii",
+    "last_seen_at": "2026-12-16T21:40:13.777816Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
     "handle": "leila_william",
-    "last_seen_at": "2026-12-15T22:20:40.442611Z",
+    "last_seen_at": "2026-12-16T21:27:53.839708Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "leonardofrancocase",
+    "last_seen_at": "2026-12-16T21:34:20.970331Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "lika.hc",
+    "last_seen_at": "2026-12-16T21:43:17.376653Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 90.0,
     "times_seen": 1
   },
   {
-    "handle": "lilou.menard7",
-    "last_seen_at": "2026-12-15T22:20:54.037695Z",
+    "handle": "lilica_e_filo",
+    "last_seen_at": "2026-12-16T21:32:03.369254Z",
     "last_invited_at": null,
     "last_status": "approved",
-    "last_score": 85.0,
+    "last_score": 92.0,
     "times_seen": 1
+  },
+  {
+    "handle": "lilou.menard7",
+    "last_seen_at": "2026-12-16T21:27:57.445676Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 85.0,
+    "times_seen": 2
   },
   {
     "handle": "lo.basquii",
@@ -165,6 +901,22 @@
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "lojadopapacapim",
+    "last_seen_at": "2026-12-16T21:42:27.104789Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 5.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "lojatiktokshoop",
+    "last_seen_at": "2026-12-16T21:35:47.613189Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
     "times_seen": 1
   },
   {
@@ -176,6 +928,38 @@
     "times_seen": 1
   },
   {
+    "handle": "lolanip57",
+    "last_seen_at": "2026-12-16T21:38:10.097670Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "loucosporcaes",
+    "last_seen_at": "2026-12-16T21:27:43.760492Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 92.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "louisedosgatos",
+    "last_seen_at": "2026-12-16T21:29:42.790653Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "lucianacamata",
+    "last_seen_at": "2026-12-16T21:28:57.021715Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
     "handle": "luh.pets",
     "last_seen_at": "2026-12-15T22:19:14.779388Z",
     "last_invited_at": null,
@@ -184,88 +968,592 @@
     "times_seen": 1
   },
   {
-    "handle": "madiba.digital",
-    "last_seen_at": "2026-12-15T22:20:17.781608Z",
-    "last_invited_at": null,
-    "last_status": "rejected",
-    "last_score": 15.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "mayapetcreator",
-    "last_seen_at": "2026-12-15T22:18:31.952718Z",
+    "handle": "luhwrasse",
+    "last_seen_at": "2026-12-16T21:36:16.329719Z",
     "last_invited_at": null,
     "last_status": "approved",
-    "last_score": 90.0,
+    "last_score": 85.0,
     "times_seen": 1
   },
   {
-    "handle": "minizoeyork",
-    "last_seen_at": "2026-12-15T22:18:12.160869Z",
-    "last_invited_at": null,
-    "last_status": "approved",
-    "last_score": 90.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "mundopetshop10",
-    "last_seen_at": "2026-12-15T22:19:33.068490Z",
-    "last_invited_at": null,
-    "last_status": "rejected",
-    "last_score": 30.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "orelhapraiabrav",
-    "last_seen_at": "2026-12-15T22:19:10.347192Z",
-    "last_invited_at": null,
-    "last_status": "approved",
-    "last_score": 88.5,
-    "times_seen": 1
-  },
-  {
-    "handle": "patyindica30",
-    "last_seen_at": "2026-12-15T22:21:37.155354Z",
+    "handle": "luma_e_mamae_",
+    "last_seen_at": "2026-12-16T21:38:11.300569Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 87.0,
     "times_seen": 1
   },
   {
-    "handle": "radardaluna_",
-    "last_seen_at": "2026-12-15T22:21:31.073727Z",
-    "last_invited_at": null,
-    "last_status": "approved",
-    "last_score": 92.0,
-    "times_seen": 1
-  },
-  {
-    "handle": "simba.aumigos",
-    "last_seen_at": "2026-12-15T22:17:57.598409Z",
+    "handle": "lupitangacompritchas",
+    "last_seen_at": "2026-12-16T21:40:27.922673Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 90.0,
     "times_seen": 1
   },
   {
-    "handle": "tikliveshops",
-    "last_seen_at": "2026-12-15T22:20:49.687097Z",
+    "handle": "madiba.digital",
+    "last_seen_at": "2026-12-16T21:27:53.839470Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 15.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "maitevalentepet",
+    "last_seen_at": "2026-12-16T21:28:59.289488Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.6,
+    "times_seen": 1
+  },
+  {
+    "handle": "manubarcelloss",
+    "last_seen_at": "2026-12-16T21:42:55.153548Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "marcia.mottas",
+    "last_seen_at": "2026-12-16T21:37:36.085345Z",
     "last_invited_at": null,
     "last_status": "rejected",
     "last_score": 15.0,
     "times_seen": 1
   },
   {
-    "handle": "triopatas",
-    "last_seen_at": "2026-12-15T22:20:08.913723Z",
+    "handle": "mariana.verdille",
+    "last_seen_at": "2026-12-16T21:32:43.628349Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "maridodamariane",
+    "last_seen_at": "2026-12-16T21:38:00.511561Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "martachadinhosexclusivos",
+    "last_seen_at": "2026-12-16T21:30:55.551851Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "martatestaindica",
+    "last_seen_at": "2026-12-16T21:28:45.374784Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "mayapetcreator",
+    "last_seen_at": "2026-12-16T21:27:39.563023Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "mememorand0",
+    "last_seen_at": "2026-12-16T21:41:51.424506Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "mia_e_cia",
+    "last_seen_at": "2026-12-16T21:33:08.852005Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 25.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "mikaelsonrecomenda",
+    "last_seen_at": "2026-12-16T21:35:00.705490Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "minizoeyork",
+    "last_seen_at": "2026-12-16T21:27:26.331979Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "mundopetshop10",
+    "last_seen_at": "2026-12-16T21:27:43.761200Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 30.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "nanda_lisss",
+    "last_seen_at": "2026-12-16T21:37:02.215674Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "natalia.guis",
+    "last_seen_at": "2026-12-16T21:38:15.811867Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.3,
+    "times_seen": 1
+  },
+  {
+    "handle": "nataliasilvashop",
+    "last_seen_at": "2026-12-16T21:28:19.700101Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "newpetlive",
+    "last_seen_at": "2026-12-16T21:28:15.332408Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "nilmaoliveir4",
+    "last_seen_at": "2026-12-16T21:34:11.709125Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "nininhogansinho",
+    "last_seen_at": "2026-12-16T21:39:47.283947Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "oficial_evelynshop",
+    "last_seen_at": "2026-12-16T21:44:53.604126Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "oitogatosdavale",
+    "last_seen_at": "2026-12-16T21:29:02.461490Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "ojoao_indica",
+    "last_seen_at": "2026-12-16T21:28:24.443233Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "orelhapraiabrav",
+    "last_seen_at": "2026-12-16T21:27:39.563230Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 88.5,
+    "times_seen": 2
+  },
+  {
+    "handle": "outletbrazill",
+    "last_seen_at": "2026-12-16T21:35:12.503918Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "ozzycaofluencer",
+    "last_seen_at": "2026-12-16T21:38:25.756928Z",
     "last_invited_at": null,
     "last_status": "approved",
     "last_score": 90.0,
     "times_seen": 1
   },
   {
+    "handle": "patinhasecompanhiaa",
+    "last_seen_at": "2026-12-16T21:32:11.396910Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "patriciaalmeida387",
+    "last_seen_at": "2026-12-16T21:42:49.303030Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "patyindica30",
+    "last_seen_at": "2026-12-16T21:28:01.908089Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 87.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "petbabyecia",
+    "last_seen_at": "2026-12-16T21:44:25.039016Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 33.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "petilypetshop",
+    "last_seen_at": "2026-12-16T21:33:22.255111Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "radardaluna_",
+    "last_seen_at": "2026-12-16T21:27:57.445530Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 92.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "raianesouza062",
+    "last_seen_at": "2026-12-16T21:38:24.611195Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 30.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "rebeccaindica",
+    "last_seen_at": "2026-12-16T21:38:43.190590Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Sem sinal de nicho pet/cães nas categorias/contexto (Home Improvement).",
+    "last_score": null,
+    "times_seen": 1
+  },
+  {
+    "handle": "ricardo.pia2026",
+    "last_seen_at": "2026-12-16T21:42:05.151295Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "rickldlindica",
+    "last_seen_at": "2026-12-16T21:42:18.427596Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "rijecordeiro",
+    "last_seen_at": "2026-12-16T21:39:02.564438Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "rocadaray",
+    "last_seen_at": "2026-12-16T21:27:57.445064Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.5,
+    "times_seen": 1
+  },
+  {
+    "handle": "ronaldobkb92",
+    "last_seen_at": "2026-12-16T21:38:30.401103Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "roneyofertas3",
+    "last_seen_at": "2026-12-16T21:39:17.711280Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "rosyoliveirafagundes",
+    "last_seen_at": "2026-12-16T21:30:33.104304Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "senhorsheik1",
+    "last_seen_at": "2026-12-16T21:27:26.331745Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "shoppaulawintter",
+    "last_seen_at": "2026-12-16T21:40:09.501256Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "shopping.romance",
+    "last_seen_at": "2026-12-16T21:33:50.878614Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "shoppopbrasil",
+    "last_seen_at": "2026-12-16T21:43:35.449679Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "silva.celeste",
+    "last_seen_at": "2026-12-16T21:43:56.738084Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "simba.aumigos",
+    "last_seen_at": "2026-12-16T21:27:19.747634Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "sofiagold.0",
+    "last_seen_at": "2026-12-16T21:36:07.108601Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 92.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "sol.shihtzuu",
+    "last_seen_at": "2026-12-16T21:28:01.907349Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "sp7sym2",
+    "last_seen_at": "2026-12-16T21:44:31.151746Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "sukitadog",
+    "last_seen_at": "2026-12-16T21:30:27.201660Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "susaninha.olyvia",
+    "last_seen_at": "2026-12-16T21:31:37.023854Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "taciaeosgatos",
+    "last_seen_at": "2026-12-16T21:33:44.902944Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "tais.costha",
+    "last_seen_at": "2026-12-16T21:34:54.789109Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "talinevivi",
+    "last_seen_at": "2026-12-16T21:43:58.800438Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "tatifranco2026",
+    "last_seen_at": "2026-12-16T21:41:55.975003Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "thayecriss",
+    "last_seen_at": "2026-12-16T21:44:43.974652Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 88.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "thaynaandradeshop",
+    "last_seen_at": "2026-12-16T21:41:20.106947Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "theodoro.thoithoi",
+    "last_seen_at": "2026-12-16T21:27:53.839224Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "thiago.cristofani",
+    "last_seen_at": "2026-12-16T21:34:16.756820Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 87.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "thiagooliveira2482",
+    "last_seen_at": "2026-12-16T21:44:02.490754Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "tikliveshops",
+    "last_seen_at": "2026-12-16T21:27:53.839786Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 15.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "travessurasdofofura",
+    "last_seen_at": "2026-12-16T21:41:33.388965Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "triopatas",
+    "last_seen_at": "2026-12-16T21:27:48.478489Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 90.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "universodospets2",
+    "last_seen_at": "2026-12-16T21:28:06.361115Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 75.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "user1502393082653",
+    "last_seen_at": "2026-12-16T21:43:39.738113Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 10.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "user4294425810323",
+    "last_seen_at": "2026-12-16T21:42:43.639523Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 85.0,
+    "times_seen": 1
+  },
+  {
     "handle": "utilihub",
-    "last_seen_at": "2026-12-15T22:20:58.282056Z",
+    "last_seen_at": "2026-12-16T21:28:01.908194Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 15.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "valentina.shihtzu2",
+    "last_seen_at": "2026-12-16T21:27:48.478239Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 90.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "vanmuradian.sistemica",
+    "last_seen_at": "2026-12-16T21:39:35.981278Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 20.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "vemnoluxo",
+    "last_seen_at": "2026-12-16T21:36:11.070660Z",
     "last_invited_at": null,
     "last_status": "rejected",
     "last_score": 15.0,
@@ -273,18 +1561,42 @@
   },
   {
     "handle": "veschmegel",
-    "last_seen_at": "2026-12-15T22:17:56.398656Z",
+    "last_seen_at": "2026-12-16T21:27:19.747488Z",
+    "last_invited_at": null,
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
+    "last_score": 10.0,
+    "times_seen": 2
+  },
+  {
+    "handle": "victorwolftreinador",
+    "last_seen_at": "2026-12-16T21:41:06.742016Z",
+    "last_invited_at": null,
+    "last_status": "approved",
+    "last_score": 95.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "vivitanuma",
+    "last_seen_at": "2026-12-16T21:36:47.518250Z",
     "last_invited_at": null,
     "last_status": "rejected",
-    "last_score": 10.0,
+    "last_score": 15.0,
+    "times_seen": 1
+  },
+  {
+    "handle": "winkelszammetti",
+    "last_seen_at": "2026-12-16T21:45:08.236547Z",
+    "last_invited_at": null,
+    "last_status": "rejected",
+    "last_score": 15.0,
     "times_seen": 1
   },
   {
     "handle": "yuganzai101",
-    "last_seen_at": "2026-12-15T22:19:00.040617Z",
+    "last_seen_at": "2026-12-16T21:27:39.563330Z",
     "last_invited_at": null,
-    "last_status": "rejected",
+    "last_status": "filtered: Já avaliado dentro da janela de 90 dias (2026-12-15).",
     "last_score": 5.0,
-    "times_seen": 1
+    "times_seen": 2
   }
 ]

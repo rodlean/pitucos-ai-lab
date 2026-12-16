@@ -1,5 +1,5 @@
-﻿import json
-from datetime import datetime, timedelta, timezone
+import json
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from src.schemas import CreatorRawProfile, HeuristicFilterResult, SeenCreatorEntry
@@ -43,13 +43,13 @@ class SeenCreatorsLedger:
         if not entry:
             return False, None
 
-        now = reference_time or datetime.now(timezone.utc)
+        now = reference_time or datetime.now(UTC)
         if now.tzinfo is None:
-            now = now.replace(tzinfo=timezone.utc)
+            now = now.replace(tzinfo=UTC)
 
         last_ref = entry.last_invited_at or entry.last_seen_at
         if last_ref.tzinfo is None:
-            last_ref = last_ref.replace(tzinfo=timezone.utc)
+            last_ref = last_ref.replace(tzinfo=UTC)
 
         cutoff = now - timedelta(days=cooldown_days)
         if last_ref >= cutoff:
@@ -67,9 +67,9 @@ class SeenCreatorsLedger:
         seen_at: datetime | None = None,
     ) -> SeenCreatorEntry:
         normalized = handle.strip().lstrip("@").lower()
-        now = seen_at or datetime.now(timezone.utc)
+        now = seen_at or datetime.now(UTC)
         if now.tzinfo is None:
-            now = now.replace(tzinfo=timezone.utc)
+            now = now.replace(tzinfo=UTC)
 
         existing = self.entries.get(normalized)
         if existing:

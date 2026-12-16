@@ -4,7 +4,7 @@ import argparse
 import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -147,7 +147,7 @@ def run_dry_run(
     report: dict[str, Any] = {
         "mode": "DRY_RUN_SAFE (NO_SEND_CLICK)",
         "fill_draft_enabled": fill_draft,
-        "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+        "timestamp_utc": datetime.now(UTC).isoformat(),
         "source_json": str(input_json),
         "target_url": url or DEFAULT_INVITE_URL,
         "invitation_name": prepared_name,

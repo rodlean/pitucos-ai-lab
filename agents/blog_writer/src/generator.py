@@ -1,12 +1,12 @@
-import requests
 import base64
 import json
 import os
+
+import requests
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-from agents.blog_writer.src.product_catalog import format_catalog_for_prompt
 from agents.blog_writer.src.schemas import BlogPostDraft
 
 load_dotenv()
@@ -55,7 +55,7 @@ def _get_genai_client() -> genai.Client:
     """Initialize and return an authenticated Google GenAI client."""
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
-        raise EnvironmentError(
+        raise OSError(
             "GEMINI_API_KEY is missing. Set it in your .env file before running the generator."
         )
     return genai.Client(api_key=api_key)

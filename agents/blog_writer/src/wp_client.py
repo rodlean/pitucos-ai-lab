@@ -29,7 +29,7 @@ def _get_wp_config() -> tuple[str, str, str]:
         missing.append("WP_APP_PASSWORD")
 
     if missing:
-        raise EnvironmentError(
+        raise OSError(
             f"Missing WordPress environment variables: {', '.join(missing)}. "
             "Set them in your .env file before publishing."
         )
@@ -222,7 +222,7 @@ def _build_faq_schema_script(faq_items: list) -> str:
         "@type": "FAQPage",
         "mainEntity": main_entity,
     }
-    json_payload = json.dumps(schema_data, ensure_ascii=False, indent=2).replace("</", "<\/")
+    json_payload = json.dumps(schema_data, ensure_ascii=False, indent=2).replace("</", r"<\/")
     return f'\n<script type="application/ld+json">\n{json_payload}\n</script>'
 
 

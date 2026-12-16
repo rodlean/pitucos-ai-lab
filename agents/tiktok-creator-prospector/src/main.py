@@ -1,11 +1,17 @@
-﻿import argparse
+from dotenv import load_dotenv
+load_dotenv()
+import argparse
 import csv
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from src.filters import SeenCreatorsLedger, apply_heuristic_filters
-from src.ingest import deduplicate_profiles, load_creators_from_json, load_creators_from_text
+from src.ingest import (
+    deduplicate_profiles,
+    load_creators_from_json,
+    load_creators_from_text,
+)
 from src.qualifier import CreatorQualifier
 from src.ranker import rank_and_batch_creators
 from src.schemas import CreatorEvaluation, CreatorRawProfile, RankedCreatorRecord
@@ -198,7 +204,7 @@ def main() -> None:
 
     ledger.save()
 
-    run_id = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    run_id = datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
     exported = export_results(
         ranked_records=ranked_records,
         batches=batches,

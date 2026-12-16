@@ -1,0 +1,1183 @@
+{
+  "version": "1.0.0",
+  "records": {
+    "bentooshihtzu": {
+      "handle": "bentooshihtzu",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085957Z"
+    },
+    "laarissatenorio": {
+      "handle": "laarissatenorio",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085969Z"
+    },
+    "lola.lhasa": {
+      "handle": "lola.lhasa",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085974Z"
+    },
+    "clubepipocaepandora": {
+      "handle": "clubepipocaepandora",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085977Z"
+    },
+    "jubienala": {
+      "handle": "jubienala",
+      "status": "shop_account_conflict",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "The invitation failed because the creator is linked with a shop account.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086063Z"
+    },
+    "fofuricescloset": {
+      "handle": "fofuricescloset",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085984Z"
+    },
+    "lilou.menard7": {
+      "handle": "lilou.menard7",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085993Z"
+    },
+    "bia.nand": {
+      "handle": "bia.nand",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.085997Z"
+    },
+    "dailylafabian": {
+      "handle": "dailylafabian",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086000Z"
+    },
+    "patyindica30": {
+      "handle": "patyindica30",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086003Z"
+    },
+    "beth.lhasa": {
+      "handle": "beth.lhasa",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086009Z"
+    },
+    "amanda_marques56": {
+      "handle": "amanda_marques56",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086014Z"
+    },
+    "eua_thori": {
+      "handle": "eua_thori",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086018Z"
+    },
+    "sophialouback_": {
+      "handle": "sophialouback_",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086021Z"
+    },
+    "brunaaragon_": {
+      "handle": "brunaaragon_",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086030Z"
+    },
+    "duda_f_mendes": {
+      "handle": "duda_f_mendes",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086033Z"
+    },
+    "lorenacassab_": {
+      "handle": "lorenacassab_",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086038Z"
+    },
+    "nayaragouveia8": {
+      "handle": "nayaragouveia8",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086041Z"
+    },
+    "anaclarasilveira_21": {
+      "handle": "anaclarasilveira_21",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086044Z"
+    },
+    "vitoriamalheiros__": {
+      "handle": "vitoriamalheiros__",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086048Z"
+    },
+    "carolinalvess": {
+      "handle": "carolinalvess",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086051Z"
+    },
+    "adrianasantiagom": {
+      "handle": "adrianasantiagom",
+      "status": "uploaded_ok",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": null,
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086054Z"
+    },
+    "ykaro_guimaraes1": {
+      "handle": "ykaro_guimaraes1",
+      "status": "account_not_found",
+      "rank_position": 999999,
+      "overall_score": 0.0,
+      "last_error_reason": "Account doesn't exist on TikTok.",
+      "batch_file": "pitucos_creators_batch_23.xlsx",
+      "updated_at": "2026-12-16T13:25:40.086060Z"
+    },
+    "radardaluna_": {
+      "handle": "radardaluna_",
+      "status": "exported_batch",
+      "rank_position": 6,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768533Z"
+    },
+    "triopatas": {
+      "handle": "triopatas",
+      "status": "exported_batch",
+      "rank_position": 7,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768547Z"
+    },
+    "simba.aumigos": {
+      "handle": "simba.aumigos",
+      "status": "exported_batch",
+      "rank_position": 8,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768552Z"
+    },
+    "avidacompandora": {
+      "handle": "avidacompandora",
+      "status": "exported_batch",
+      "rank_position": 9,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768557Z"
+    },
+    "minizoeyork": {
+      "handle": "minizoeyork",
+      "status": "exported_batch",
+      "rank_position": 10,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768561Z"
+    },
+    "leila_william": {
+      "handle": "leila_william",
+      "status": "exported_batch",
+      "rank_position": 11,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768565Z"
+    },
+    "mayapetcreator": {
+      "handle": "mayapetcreator",
+      "status": "exported_batch",
+      "rank_position": 12,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768569Z"
+    },
+    "clubepet.br": {
+      "handle": "clubepet.br",
+      "status": "exported_batch",
+      "rank_position": 13,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768573Z"
+    },
+    "ingrid.sdsilva": {
+      "handle": "ingrid.sdsilva",
+      "status": "exported_batch",
+      "rank_position": 14,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768577Z"
+    },
+    "lo.basquii": {
+      "handle": "lo.basquii",
+      "status": "exported_batch",
+      "rank_position": 15,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768581Z"
+    },
+    "luh.pets": {
+      "handle": "luh.pets",
+      "status": "exported_batch",
+      "rank_position": 16,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768585Z"
+    },
+    "orelhapraiabrav": {
+      "handle": "orelhapraiabrav",
+      "status": "exported_batch",
+      "rank_position": 17,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768589Z"
+    },
+    "akarineramires": {
+      "handle": "akarineramires",
+      "status": "exported_batch",
+      "rank_position": 18,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_13_20261216_102540.xlsx",
+      "updated_at": "2026-12-16T13:25:40.768592Z"
+    },
+    "victorwolftreinador": {
+      "handle": "victorwolftreinador",
+      "status": "exported_batch",
+      "rank_position": 1,
+      "overall_score": 95.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990389Z"
+    },
+    "bartsalsichinha": {
+      "handle": "bartsalsichinha",
+      "status": "exported_batch",
+      "rank_position": 2,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990402Z"
+    },
+    "eusouamelzoca": {
+      "handle": "eusouamelzoca",
+      "status": "exported_batch",
+      "rank_position": 3,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990406Z"
+    },
+    "loucosporcaes": {
+      "handle": "loucosporcaes",
+      "status": "exported_batch",
+      "rank_position": 4,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990410Z"
+    },
+    "lilica_e_filo": {
+      "handle": "lilica_e_filo",
+      "status": "exported_batch",
+      "rank_position": 5,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990414Z"
+    },
+    "sofiagold.0": {
+      "handle": "sofiagold.0",
+      "status": "exported_batch",
+      "rank_position": 6,
+      "overall_score": 92.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990418Z"
+    },
+    "amoraezeca": {
+      "handle": "amoraezeca",
+      "status": "exported_batch",
+      "rank_position": 7,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990422Z"
+    },
+    "ozzycaofluencer": {
+      "handle": "ozzycaofluencer",
+      "status": "exported_batch",
+      "rank_position": 8,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990427Z"
+    },
+    "valentina.shihtzu2": {
+      "handle": "valentina.shihtzu2",
+      "status": "exported_batch",
+      "rank_position": 9,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990434Z"
+    },
+    "theodoro.thoithoi": {
+      "handle": "theodoro.thoithoi",
+      "status": "exported_batch",
+      "rank_position": 10,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990438Z"
+    },
+    "junespitz_": {
+      "handle": "junespitz_",
+      "status": "exported_batch",
+      "rank_position": 11,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990442Z"
+    },
+    "sukitadog": {
+      "handle": "sukitadog",
+      "status": "exported_batch",
+      "rank_position": 12,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990445Z"
+    },
+    "sol.shihtzuu": {
+      "handle": "sol.shihtzuu",
+      "status": "exported_batch",
+      "rank_position": 13,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990449Z"
+    },
+    "familiapets5": {
+      "handle": "familiapets5",
+      "status": "exported_batch",
+      "rank_position": 14,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990452Z"
+    },
+    "dr.rennanviegass": {
+      "handle": "dr.rennanviegass",
+      "status": "exported_batch",
+      "rank_position": 15,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990456Z"
+    },
+    ".by.gio": {
+      "handle": ".by.gio",
+      "status": "exported_batch",
+      "rank_position": 16,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990459Z"
+    },
+    "lika.hc": {
+      "handle": "lika.hc",
+      "status": "exported_batch",
+      "rank_position": 17,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990465Z"
+    },
+    "lupitangacompritchas": {
+      "handle": "lupitangacompritchas",
+      "status": "exported_batch",
+      "rank_position": 18,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990468Z"
+    },
+    "camila.luisa.sc": {
+      "handle": "camila.luisa.sc",
+      "status": "exported_batch",
+      "rank_position": 19,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990472Z"
+    },
+    "travessurasdofofura": {
+      "handle": "travessurasdofofura",
+      "status": "exported_batch",
+      "rank_position": 20,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990475Z"
+    },
+    "karolyces": {
+      "handle": "karolyces",
+      "status": "exported_batch",
+      "rank_position": 21,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990479Z"
+    },
+    "daiannyluzz": {
+      "handle": "daiannyluzz",
+      "status": "exported_batch",
+      "rank_position": 22,
+      "overall_score": 90.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990484Z"
+    },
+    "drgabrielvet": {
+      "handle": "drgabrielvet",
+      "status": "exported_batch",
+      "rank_position": 23,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990489Z"
+    },
+    "petilypetshop": {
+      "handle": "petilypetshop",
+      "status": "exported_batch",
+      "rank_position": 24,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990494Z"
+    },
+    "nanda_lisss": {
+      "handle": "nanda_lisss",
+      "status": "exported_batch",
+      "rank_position": 25,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990497Z"
+    },
+    "bobejake": {
+      "handle": "bobejake",
+      "status": "exported_batch",
+      "rank_position": 26,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990500Z"
+    },
+    "gabrielramostiktokshop": {
+      "handle": "gabrielramostiktokshop",
+      "status": "exported_batch",
+      "rank_position": 27,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990505Z"
+    },
+    "biancateschke": {
+      "handle": "biancateschke",
+      "status": "exported_batch",
+      "rank_position": 28,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990508Z"
+    },
+    "rocadaray": {
+      "handle": "rocadaray",
+      "status": "exported_batch",
+      "rank_position": 29,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990512Z"
+    },
+    "eufeliciolucas": {
+      "handle": "eufeliciolucas",
+      "status": "exported_batch",
+      "rank_position": 30,
+      "overall_score": 88.5,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990515Z"
+    },
+    "natalia.guis": {
+      "handle": "natalia.guis",
+      "status": "exported_batch",
+      "rank_position": 31,
+      "overall_score": 88.3,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990518Z"
+    },
+    "thayecriss": {
+      "handle": "thayecriss",
+      "status": "exported_batch",
+      "rank_position": 32,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990522Z"
+    },
+    "anubiapn": {
+      "handle": "anubiapn",
+      "status": "exported_batch",
+      "rank_position": 33,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990525Z"
+    },
+    "nininhogansinho": {
+      "handle": "nininhogansinho",
+      "status": "exported_batch",
+      "rank_position": 34,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990528Z"
+    },
+    "betoschon": {
+      "handle": "betoschon",
+      "status": "exported_batch",
+      "rank_position": 35,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990531Z"
+    },
+    "brendarossettii": {
+      "handle": "brendarossettii",
+      "status": "exported_batch",
+      "rank_position": 36,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990535Z"
+    },
+    "criatoriolaia": {
+      "handle": "criatoriolaia",
+      "status": "exported_batch",
+      "rank_position": 37,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990539Z"
+    },
+    "diretorrecomendaoficial": {
+      "handle": "diretorrecomendaoficial",
+      "status": "exported_batch",
+      "rank_position": 38,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990543Z"
+    },
+    "anashoppet": {
+      "handle": "anashoppet",
+      "status": "exported_batch",
+      "rank_position": 39,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990546Z"
+    },
+    "farofices": {
+      "handle": "farofices",
+      "status": "exported_batch",
+      "rank_position": 40,
+      "overall_score": 88.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990550Z"
+    },
+    "maitevalentepet": {
+      "handle": "maitevalentepet",
+      "status": "exported_batch",
+      "rank_position": 41,
+      "overall_score": 87.6,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990553Z"
+    },
+    "dra.karineramires": {
+      "handle": "dra.karineramires",
+      "status": "exported_batch",
+      "rank_position": 42,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990556Z"
+    },
+    "luma_e_mamae_": {
+      "handle": "luma_e_mamae_",
+      "status": "exported_batch",
+      "rank_position": 43,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990559Z"
+    },
+    "manubarcelloss": {
+      "handle": "manubarcelloss",
+      "status": "exported_batch",
+      "rank_position": 44,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990562Z"
+    },
+    "donateloemikelangela": {
+      "handle": "donateloemikelangela",
+      "status": "exported_batch",
+      "rank_position": 45,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990567Z"
+    },
+    "thiago.cristofani": {
+      "handle": "thiago.cristofani",
+      "status": "exported_batch",
+      "rank_position": 46,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990570Z"
+    },
+    "amor_di_patas": {
+      "handle": "amor_di_patas",
+      "status": "exported_batch",
+      "rank_position": 47,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990573Z"
+    },
+    "juma.dasilva": {
+      "handle": "juma.dasilva",
+      "status": "exported_batch",
+      "rank_position": 48,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990577Z"
+    },
+    "janaejorgee": {
+      "handle": "janaejorgee",
+      "status": "exported_batch",
+      "rank_position": 49,
+      "overall_score": 87.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990580Z"
+    },
+    "senhorsheik1": {
+      "handle": "senhorsheik1",
+      "status": "exported_batch",
+      "rank_position": 50,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990584Z"
+    },
+    "aumora98": {
+      "handle": "aumora98",
+      "status": "exported_batch",
+      "rank_position": 51,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990588Z"
+    },
+    "juniordiamonds2026": {
+      "handle": "juniordiamonds2026",
+      "status": "exported_batch",
+      "rank_position": 52,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990592Z"
+    },
+    "annyrecomenda0": {
+      "handle": "annyrecomenda0",
+      "status": "exported_batch",
+      "rank_position": 53,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990595Z"
+    },
+    "user4294425810323": {
+      "handle": "user4294425810323",
+      "status": "exported_batch",
+      "rank_position": 54,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990599Z"
+    },
+    "felipeloboo_": {
+      "handle": "felipeloboo_",
+      "status": "exported_batch",
+      "rank_position": 55,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990603Z"
+    },
+    "cteleonardobarbosa": {
+      "handle": "cteleonardobarbosa",
+      "status": "exported_batch",
+      "rank_position": 56,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990608Z"
+    },
+    "shoppaulawintter": {
+      "handle": "shoppaulawintter",
+      "status": "exported_batch",
+      "rank_position": 57,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990611Z"
+    },
+    "jessicagazzoni_": {
+      "handle": "jessicagazzoni_",
+      "status": "exported_batch",
+      "rank_position": 58,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990615Z"
+    },
+    "danoliveira021": {
+      "handle": "danoliveira021",
+      "status": "exported_batch",
+      "rank_position": 59,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990618Z"
+    },
+    "do_0_ao_rancho": {
+      "handle": "do_0_ao_rancho",
+      "status": "exported_batch",
+      "rank_position": 60,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990621Z"
+    },
+    "ojoao_indica": {
+      "handle": "ojoao_indica",
+      "status": "exported_batch",
+      "rank_position": 61,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990624Z"
+    },
+    "ericaikezilirecomenda": {
+      "handle": "ericaikezilirecomenda",
+      "status": "exported_batch",
+      "rank_position": 62,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990627Z"
+    },
+    "healthpetshop": {
+      "handle": "healthpetshop",
+      "status": "exported_batch",
+      "rank_position": 63,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990633Z"
+    },
+    "emillyburim": {
+      "handle": "emillyburim",
+      "status": "exported_batch",
+      "rank_position": 64,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990636Z"
+    },
+    "patinhasecompanhiaa": {
+      "handle": "patinhasecompanhiaa",
+      "status": "exported_batch",
+      "rank_position": 65,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990641Z"
+    },
+    "patriciaalmeida387": {
+      "handle": "patriciaalmeida387",
+      "status": "exported_batch",
+      "rank_position": 66,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990644Z"
+    },
+    "amandapaesferrari": {
+      "handle": "amandapaesferrari",
+      "status": "exported_batch",
+      "rank_position": 67,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990648Z"
+    },
+    "sp7sym2": {
+      "handle": "sp7sym2",
+      "status": "exported_batch",
+      "rank_position": 68,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990651Z"
+    },
+    "aylamoraesoficial": {
+      "handle": "aylamoraesoficial",
+      "status": "exported_batch",
+      "rank_position": 69,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990654Z"
+    },
+    "oficial_evelynshop": {
+      "handle": "oficial_evelynshop",
+      "status": "exported_batch",
+      "rank_position": 70,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990657Z"
+    },
+    "apm.carvalho": {
+      "handle": "apm.carvalho",
+      "status": "exported_batch",
+      "rank_position": 71,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990661Z"
+    },
+    "talinevivi": {
+      "handle": "talinevivi",
+      "status": "exported_batch",
+      "rank_position": 72,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990665Z"
+    },
+    "euojoaorocha": {
+      "handle": "euojoaorocha",
+      "status": "exported_batch",
+      "rank_position": 73,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990668Z"
+    },
+    "rosyoliveirafagundes": {
+      "handle": "rosyoliveirafagundes",
+      "status": "exported_batch",
+      "rank_position": 74,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990671Z"
+    },
+    "andreia.bedin": {
+      "handle": "andreia.bedin",
+      "status": "exported_batch",
+      "rank_position": 75,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990674Z"
+    },
+    "tais.costha": {
+      "handle": "tais.costha",
+      "status": "exported_batch",
+      "rank_position": 76,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990679Z"
+    },
+    "mariana.verdille": {
+      "handle": "mariana.verdille",
+      "status": "exported_batch",
+      "rank_position": 77,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990682Z"
+    },
+    "lolanip57": {
+      "handle": "lolanip57",
+      "status": "exported_batch",
+      "rank_position": 78,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990685Z"
+    },
+    "henriqueindica55": {
+      "handle": "henriqueindica55",
+      "status": "exported_batch",
+      "rank_position": 79,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990690Z"
+    },
+    "tatifranco2026": {
+      "handle": "tatifranco2026",
+      "status": "exported_batch",
+      "rank_position": 80,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990693Z"
+    },
+    "thaynaandradeshop": {
+      "handle": "thaynaandradeshop",
+      "status": "exported_batch",
+      "rank_position": 81,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990697Z"
+    },
+    "helenarossi_1": {
+      "handle": "helenarossi_1",
+      "status": "exported_batch",
+      "rank_position": 82,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990700Z"
+    },
+    "rickldlindica": {
+      "handle": "rickldlindica",
+      "status": "exported_batch",
+      "rank_position": 83,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990704Z"
+    },
+    "susaninha.olyvia": {
+      "handle": "susaninha.olyvia",
+      "status": "exported_batch",
+      "rank_position": 84,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990707Z"
+    },
+    "maridodamariane": {
+      "handle": "maridodamariane",
+      "status": "exported_batch",
+      "rank_position": 85,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990710Z"
+    },
+    "aludmilabeca": {
+      "handle": "aludmilabeca",
+      "status": "exported_batch",
+      "rank_position": 86,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990714Z"
+    },
+    "luhwrasse": {
+      "handle": "luhwrasse",
+      "status": "exported_batch",
+      "rank_position": 87,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990717Z"
+    },
+    "martatestaindica": {
+      "handle": "martatestaindica",
+      "status": "exported_batch",
+      "rank_position": 88,
+      "overall_score": 85.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990720Z"
+    },
+    "universodospets2": {
+      "handle": "universodospets2",
+      "status": "exported_batch",
+      "rank_position": 89,
+      "overall_score": 75.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990724Z"
+    },
+    "cleo59513": {
+      "handle": "cleo59513",
+      "status": "exported_batch",
+      "rank_position": 90,
+      "overall_score": 75.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990727Z"
+    },
+    "_anna.luiza09": {
+      "handle": "_anna.luiza09",
+      "status": "exported_batch",
+      "rank_position": 91,
+      "overall_score": 73.0,
+      "last_error_reason": null,
+      "batch_file": "batch_upload_creators_91_20261216_190146.xlsx",
+      "updated_at": "2026-12-16T22:01:46.990730Z"
+    }
+  },
+  "telemetry_history": [
+    {
+      "step": "reconcile_errors",
+      "executed_at": "2026-12-16T13:25:40.086069Z",
+      "total_candidates": 23,
+      "eligible_exported": 0,
+      "skipped_idempotent": 0,
+      "uploaded_ok": 13,
+      "failed_not_found": 10,
+      "failed_shop_conflict": 1,
+      "output_artifact": "data\\state\\outreach_state.json"
+    },
+    {
+      "step": "export_batch_template",
+      "executed_at": "2026-12-16T13:25:40.768600Z",
+      "total_candidates": 23,
+      "eligible_exported": 13,
+      "skipped_idempotent": 10,
+      "uploaded_ok": 0,
+      "failed_not_found": 0,
+      "failed_shop_conflict": 0,
+      "output_artifact": "data\\processed\\batch_upload_creators_13_20261216_102540.xlsx"
+    },
+    {
+      "step": "export_batch_template",
+      "executed_at": "2026-12-16T22:01:46.990736Z",
+      "total_candidates": 91,
+      "eligible_exported": 91,
+      "skipped_idempotent": 0,
+      "uploaded_ok": 0,
+      "failed_not_found": 0,
+      "failed_shop_conflict": 0,
+      "output_artifact": "data\\processed\\batch_upload_creators_91_20261216_190146.xlsx"
+    }
+  ]
+}
