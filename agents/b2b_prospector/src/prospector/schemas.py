@@ -6,6 +6,8 @@ from pydantic import BaseModel, Field, field_validator
 
 PlaceCategory = Literal["pet_shop", "veterinary", "pet_care", "unknown"]
 EnrichmentStatus = Literal["enriched", "cached", "no_website", "failed"]
+RecommendedChannel = Literal["email", "phone_or_whatsapp", "instagram_or_visit", "none"]
+HITLStatus = Literal["approved_for_review", "needs_manual_check", "discarded"]
 
 
 class SearchQuery(BaseModel):
@@ -69,3 +71,20 @@ class EnrichedLead(BaseModel):
     attempts: int = Field(default=0, ge=0)
     error: str | None = None
     website_data: WebsiteSnapshot | None = None
+
+
+class QualificationResult(BaseModel):
+    fit_score: int = Field(..., ge=0, le=100)
+    observed_facts: list[str] = Field(default_factory=list)
+    inferred_opportunities: list[str] = Field(default_factory=list)
+    suggested_catalog: list[str] = Field(default_factory=list)
+    recommended_channel: RecommendedChannel = "none"
+    draft_message: str = ""
+
+
+class HITLQueueItem(BaseModel):
+    dedup_key: str
+    lead: EnrichedLead
+    qualification: QualificationResult
+    hitl_status: HITLStatus
+    decision_reason: str

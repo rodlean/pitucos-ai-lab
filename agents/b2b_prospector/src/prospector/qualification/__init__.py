@@ -1,0 +1,1 @@
+"""Qualificação determinística e preparação de abordagem B2B."""
