@@ -5,6 +5,7 @@ from pydantic import BaseModel, Field, field_validator
 
 
 PlaceCategory = Literal["pet_shop", "veterinary", "pet_care", "unknown"]
+EnrichmentStatus = Literal["enriched", "cached", "no_website", "failed"]
 
 
 class SearchQuery(BaseModel):
@@ -51,3 +52,20 @@ class RawPlace(BaseModel):
         if not v.startswith(("http://", "https://")):
             return f"https://{v}"
         return v
+
+
+class WebsiteSnapshot(BaseModel):
+    url: str
+    title: str | None = None
+    meta_description: str | None = None
+    text_excerpt: str = ""
+    found_emails: list[str] = Field(default_factory=list)
+    detected_signals: list[str] = Field(default_factory=list)
+
+
+class EnrichedLead(BaseModel):
+    place: RawPlace
+    status: EnrichmentStatus = "no_website"
+    attempts: int = Field(default=0, ge=0)
+    error: str | None = None
+    website_data: WebsiteSnapshot | None = None
