@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: ai-b2b-prospector
+Version: 0.1.0
+Summary: Pipeline de prospecção e qualificação B2B com provedores intercambiáveis e Structured Outputs
+Requires-Python: >=3.11
+Requires-Dist: pydantic<3.0,>=2.7
+Requires-Dist: httpx<1.0,>=0.27
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=8.0; extra == "dev"
+Requires-Dist: pytest-asyncio<1.0,>=0.23; extra == "dev"

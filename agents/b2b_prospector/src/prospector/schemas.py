@@ -1,0 +1,53 @@
+from __future__ import annotations
+
+from typing import Literal
+from pydantic import BaseModel, Field, field_validator
+
+
+PlaceCategory = Literal["pet_shop", "veterinary", "pet_care", "unknown"]
+
+
+class SearchQuery(BaseModel):
+    city: str = Field(..., min_length=2)
+    neighborhood: str | None = None
+    category: PlaceCategory = "pet_shop"
+    limit: int = Field(default=30, ge=1, le=200)
+
+    @field_validator("city", "neighborhood", mode="before")
+    @classmethod
+    def _clean_text(cls, v: object) -> object:
+        if isinstance(v, str):
+            cleaned = " ".join(v.strip().split())
+            return cleaned or None
+        return v
+
+
+class RawPlace(BaseModel):
+    source: str = Field(..., min_length=1)
+    source_id: str = Field(..., min_length=1)
+    name: str = Field(..., min_length=1)
+    category: PlaceCategory = "unknown"
+    address: str | None = None
+    neighborhood: str | None = None
+    city: str | None = None
+    phone: str | None = None
+    website: str | None = None
+    latitude: float | None = Field(default=None, ge=-90.0, le=90.0)
+    longitude: float | None = Field(default=None, ge=-180.0, le=180.0)
+
+    @field_validator("name", "address", "neighborhood", "city", "phone", "website", mode="before")
+    @classmethod
+    def _normalize_optional_str(cls, v: object) -> object:
+        if isinstance(v, str):
+            cleaned = " ".join(v.strip().split())
+            return cleaned or None
+        return v
+
+    @field_validator("website")
+    @classmethod
+    def _normalize_website(cls, v: str | None) -> str | None:
+        if not v:
+            return None
+        if not v.startswith(("http://", "https://")):
+            return f"https://{v}"
+        return v

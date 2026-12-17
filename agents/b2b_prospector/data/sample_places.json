@@ -1,0 +1,21 @@
+[
+  {
+    "source_id": "seed-001",
+    "name": "  Pet Shop Cantinho do Cão  ",
+    "category": "pet_shop",
+    "address": "Rua Conde de Bonfim, 410",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "phone": "(21) 99999-0001",
+    "website": "cantinhodocao.com.br"
+  },
+  {
+    "source_id": "seed-002",
+    "name": "Clínica Vet Saúde Animal",
+    "category": "veterinary",
+    "address": "Rua Haddock Lobo, 120",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "website": "https://vetsaude.example.com"
+  }
+]

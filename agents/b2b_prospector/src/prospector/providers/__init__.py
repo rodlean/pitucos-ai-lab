@@ -1,0 +1,1 @@
+"""Provedores intercambiáveis de descoberta de estabelecimentos."""
