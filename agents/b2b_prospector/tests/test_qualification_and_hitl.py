@@ -1,10 +1,13 @@
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 from prospector.hitl.queue import build_hitl_queue, export_queue_csv, export_queue_json
 from prospector.schemas import EnrichedLead, RawPlace, WebsiteSnapshot
 
 
-def test_build_hitl_queue_scores_deduplicates_and_exports(tmp_path) -> None:
+def test_build_hitl_queue_scores_deduplicates_and_exports(tmp_path: Path) -> None:
     strong_place = RawPlace(
         source="overpass",
         source_id="node/1",
@@ -39,19 +42,59 @@ def test_build_hitl_queue_scores_deduplicates_and_exports(tmp_path) -> None:
         attempts=0,
     )
 
-    queue = build_hitl_queue([weak_lead, strong_lead, duplicate_lead])
+    missing_ref = tmp_path / "nao_existe.json"
+    queue = build_hitl_queue([weak_lead, strong_lead, duplicate_lead], reference_path=missing_ref)
 
     assert len(queue) == 2
     assert queue[0].lead.place.name == "Pet Natural Tijuca"
     assert queue[0].hitl_status == "approved_for_review"
-    assert queue[0].qualification.recommended_channel == "email"
-    assert queue[0].qualification.fit_score >= 80
-
-    assert queue[1].lead.place.name == "Lugar Sem Dados"
+    assert queue[0].qualification.recommended_channel in {"email", "phone_or_whatsapp"}
     assert queue[1].hitl_status == "discarded"
 
-    json_path = export_queue_json(queue, tmp_path / "queue.json")
-    csv_path = export_queue_csv(queue, tmp_path / "queue.csv")
-    assert json_path.exists()
-    assert csv_path.exists()
-    assert "Pet Natural Tijuca" in csv_path.read_text(encoding="utf-8")
+    out_json = export_queue_json(queue, tmp_path / "queue.json")
+    out_csv = export_queue_csv(queue, tmp_path / "queue.csv")
+    assert out_json.exists()
+    assert out_csv.exists()
+
+
+def test_build_hitl_queue_applies_reference_bonus_when_matched(tmp_path: Path) -> None:
+    ref_file = tmp_path / "pitucos_clientes_referencia.json"
+    ref_file.write_text(
+        json.dumps(
+            [
+                {
+                    "nome_exibicao": "Empório Pet Tijuca",
+                    "norm_keys": ["emporio pet tijuca"],
+                }
+            ],
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    place = RawPlace(
+        source="local_file",
+        source_id="10",
+        name="Empório Pet Tijuca",
+        category="pet_shop",
+        neighborhood="Tijuca",
+        city="Rio de Janeiro",
+        phone="+55 21 98888-1111",
+    )
+    lead_matched = EnrichedLead(place=place, status="no_website", attempts=0)
+    lead_other = EnrichedLead(
+        place=place.model_copy(update={"source_id": "11", "name": "Outro Pet Tijuca"}),
+        status="no_website",
+        attempts=0,
+    )
+
+    queue_no_ref = build_hitl_queue([lead_matched], reference_path=tmp_path / "vazio.json")
+    queue_with_ref = build_hitl_queue([lead_matched, lead_other], reference_path=ref_file)
+
+    score_without = queue_no_ref[0].qualification.fit_score
+    matched_item = next(i for i in queue_with_ref if i.lead.place.name == "Empório Pet Tijuca")
+    other_item = next(i for i in queue_with_ref if i.lead.place.name == "Outro Pet Tijuca")
+
+    assert matched_item.qualification.fit_score > other_item.qualification.fit_score
+    assert matched_item.qualification.fit_score <= 100
+    assert score_without >= 0

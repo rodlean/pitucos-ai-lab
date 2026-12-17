@@ -1,111 +1,134 @@
 from __future__ import annotations
 
 import csv
-import hashlib
+import inspect
 import json
 from pathlib import Path
-from prospector.qualification.scorer import qualify_lead
-from prospector.schemas import EnrichedLead, HITLQueueItem, HITLStatus
+from typing import Iterable
+
+from prospector.qualification.scorer import load_reference_keys, qualify_lead
+from prospector.schemas import EnrichedLead, HITLQueueItem
 
 
-def build_dedup_key(lead: EnrichedLead) -> str:
+def _make_dedup_key(lead: EnrichedLead) -> str:
     place = lead.place
-    base = "|".join(
-        [
-            (place.name or "").strip().casefold(),
-            (place.website or "").strip().casefold(),
-            (place.address or "").strip().casefold(),
-        ]
+    return (
+        f"{(place.name or '').strip().lower()}|"
+        f"{(place.address or '').strip().lower()}|"
+        f"{(place.neighborhood or '').strip().lower()}"
     )
-    return hashlib.sha256(base.encode("utf-8")).hexdigest()[:16]
+
+
+def _deduplicate_leads(leads: Iterable[EnrichedLead]) -> list[tuple[str, EnrichedLead]]:
+    seen: set[str] = set()
+    unique: list[tuple[str, EnrichedLead]] = []
+    for lead in leads:
+        key = _make_dedup_key(lead)
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append((key, lead))
+    return unique
+
+
+def _call_qualify_lead(lead: EnrichedLead, reference_keys: set[str]):
+    params = inspect.signature(qualify_lead).parameters
+    if "reference_keys" in params:
+        return qualify_lead(lead, reference_keys=reference_keys)
+    return qualify_lead(lead)
 
 
 def build_hitl_queue(
-    leads: list[EnrichedLead],
-    min_review_score: int = 50,
-    min_manual_score: int = 25,
+    leads: Iterable[EnrichedLead],
+    reference_path: str | Path | None = None,
 ) -> list[HITLQueueItem]:
-    seen_keys: set[str] = set()
-    queue: list[HITLQueueItem] = []
+    """Deduplica leads, qualifica com base na Pitucos Natural e monta a fila HITL ordenada."""
+    deduped = _deduplicate_leads(leads)
+    reference_keys = load_reference_keys(reference_path)
 
-    for lead in leads:
-        key = build_dedup_key(lead)
-        if key in seen_keys:
-            continue
-        seen_keys.add(key)
-
-        qualification = qualify_lead(lead)
-        status: HITLStatus
-        if qualification.fit_score >= min_review_score and qualification.recommended_channel != "none":
-            status = "approved_for_review"
-            reason = f"Score {qualification.fit_score} >= {min_review_score} com canal ({qualification.recommended_channel})."
-        elif qualification.fit_score >= min_manual_score:
-            status = "needs_manual_check"
-            reason = f"Score {qualification.fit_score} intermediário ou sem canal direto."
+    items: list[HITLQueueItem] = []
+    for dedup_key, lead in deduped:
+        qualification = _call_qualify_lead(lead, reference_keys)
+        has_contact = bool(
+            (lead.place.phone and lead.place.phone.strip())
+            or (lead.website_data and lead.website_data.found_emails)
+        )
+        fit_score = qualification.fit_score
+        if fit_score < 40 and not has_contact:
+            hitl_status = "discarded"
+            decision_reason = f"Fit score baixo ({fit_score}) sem canal de contato direto."
+        elif has_contact and fit_score >= 40:
+            hitl_status = "approved_for_review"
+            decision_reason = f"Fit score adequado ({fit_score}) com canal de contato disponivel."
         else:
-            status = "discarded"
-            reason = f"Score {qualification.fit_score} abaixo do corte mínimo ({min_manual_score})."
+            hitl_status = "needs_manual_check"
+            decision_reason = f"Fit score {fit_score} requer verificacao manual de fit ou contato."
 
-        queue.append(
+        items.append(
             HITLQueueItem(
-                dedup_key=key,
                 lead=lead,
                 qualification=qualification,
-                hitl_status=status,
-                decision_reason=reason,
+                dedup_key=dedup_key,
+                hitl_status=hitl_status,
+                decision_reason=decision_reason,
             )
         )
 
-    queue.sort(key=lambda item: item.qualification.fit_score, reverse=True)
-    return queue
+    items.sort(key=lambda item: item.qualification.fit_score, reverse=True)
+    return items
 
 
-def export_queue_json(queue: list[HITLQueueItem], output_path: str | Path) -> Path:
+def export_queue_json(items: Iterable[HITLQueueItem], output_path: str | Path) -> Path:
     path = Path(output_path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    payload = [item.model_dump() for item in queue]
+    payload = [item.model_dump(mode="json") for item in items]
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     return path
 
 
-def export_queue_csv(queue: list[HITLQueueItem], output_path: str | Path) -> Path:
+def export_queue_csv(items: Iterable[HITLQueueItem], output_path: str | Path) -> Path:
     path = Path(output_path)
     path.parent.mkdir(parents=True, exist_ok=True)
+    rows: list[dict[str, object]] = []
+    for item in items:
+        place = item.lead.place
+        qual = item.qualification
+        summary_text = (
+            getattr(qual, "rationale", None)
+            or getattr(qual, "draft_message", None)
+            or " | ".join(getattr(qual, "observed_facts", []) or [])
+        )
+        rows.append(
+            {
+                "name": place.name,
+                "category": place.category,
+                "neighborhood": place.neighborhood,
+                "city": place.city,
+                "phone": place.phone,
+                "website": place.website,
+                "fit_score": qual.fit_score,
+                "recommended_channel": qual.recommended_channel,
+                "hitl_status": item.hitl_status,
+                "decision_reason": item.decision_reason,
+                "summary": summary_text,
+            }
+        )
+
     fieldnames = [
-        "dedup_key",
-        "hitl_status",
-        "fit_score",
         "name",
         "category",
         "neighborhood",
-        "recommended_channel",
+        "city",
         "phone",
         "website",
-        "emails",
-        "suggested_catalog",
+        "fit_score",
+        "recommended_channel",
+        "hitl_status",
         "decision_reason",
-        "draft_message",
+        "summary",
     ]
-    with path.open("w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=fieldnames)
+    with path.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        for item in queue:
-            emails = item.lead.website_data.found_emails if item.lead.website_data else []
-            writer.writerow(
-                {
-                    "dedup_key": item.dedup_key,
-                    "hitl_status": item.hitl_status,
-                    "fit_score": item.qualification.fit_score,
-                    "name": item.lead.place.name,
-                    "category": item.lead.place.category,
-                    "neighborhood": item.lead.place.neighborhood or "",
-                    "recommended_channel": item.qualification.recommended_channel,
-                    "phone": item.lead.place.phone or "",
-                    "website": item.lead.place.website or "",
-                    "emails": "; ".join(emails),
-                    "suggested_catalog": "; ".join(item.qualification.suggested_catalog),
-                    "decision_reason": item.decision_reason,
-                    "draft_message": item.qualification.draft_message,
-                }
-            )
+        writer.writerows(rows)
     return path
