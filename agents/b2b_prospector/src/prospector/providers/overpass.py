@@ -15,19 +15,28 @@ DEFAULT_OVERPASS_ENDPOINTS: tuple[str, ...] = (
     "https://overpass.kumi.systems/api/interpreter",
 )
 
+# (south, west, north, east)
+NEIGHBORHOOD_BBOX_FALLBACKS: dict[tuple[str, str], tuple[float, float, float, float]] = {
+    ("rio de janeiro", "tijuca"): (-22.955, -43.275, -22.905, -43.215),
+}
+
+CITY_BBOX_FALLBACKS: dict[str, tuple[float, float, float, float]] = {
+    "rio de janeiro": (-23.08, -43.80, -22.74, -43.10),
+}
+
 
 class OverpassProvider(PlaceProvider):
-    """Provedor de descoberta via Overpass API (OpenStreetMap) com retry e fallback de endpoints."""
+    """Provedor de descoberta via Overpass API com detecção de HTML/XHTML, prioridade de bbox e fallback."""
 
     name = "overpass"
 
     def __init__(
         self,
         endpoints: list[str] | tuple[str, ...] | None = None,
-        timeout_seconds: float = 20.0,
+        timeout_seconds: float = 25.0,
         max_retries_per_endpoint: int = 2,
         base_backoff_seconds: float = 0.5,
-        user_agent: str = "ai-b2b-prospector/0.2 (+local-discovery)",
+        user_agent: str = "ai-b2b-prospector/0.4 (+pitucos-natural-local-discovery)",
     ) -> None:
         chosen = list(endpoints) if endpoints else list(DEFAULT_OVERPASS_ENDPOINTS)
         if not chosen:
@@ -39,83 +48,136 @@ class OverpassProvider(PlaceProvider):
         self.user_agent = user_agent
 
     async def search(self, query: SearchQuery) -> list[RawPlace]:
-        overpass_ql = self._build_query(query)
+        queries_to_try = self._build_queries_in_priority_order(query)
         last_error: str | None = None
 
         async with httpx.AsyncClient(
             timeout=self.timeout_seconds,
             headers={"User-Agent": self.user_agent},
         ) as client:
-            for endpoint in self.endpoints:
-                for attempt in range(1, self.max_retries_per_endpoint + 1):
-                    try:
-                        response = await client.post(endpoint, data={"data": overpass_ql})
-                        if response.status_code == 429 or response.status_code >= 500:
-                            raise httpx.HTTPStatusError(
-                                f"Erro HTTP {response.status_code} ao consultar Overpass API ({endpoint}).",
-                                request=response.request,
-                                response=response,
-                            )
-                        response.raise_for_status()
-                        payload: dict[str, Any] = response.json()
-                        elements = payload.get("elements", [])
-                        places = [
-                            self._element_to_raw_place(elem, default_category=query.category)
-                            for elem in elements
-                            if isinstance(elem, dict)
-                        ]
-                        return places[: query.limit]
-                    except httpx.TimeoutException as exc:
-                        last_error = f"Timeout ao consultar Overpass API em {endpoint}."
-                        if attempt < self.max_retries_per_endpoint:
-                            await asyncio.sleep(self._compute_backoff(attempt))
-                        else:
-                            break
-                    except httpx.HTTPStatusError as exc:
-                        status = exc.response.status_code if exc.response is not None else "desconhecido"
-                        last_error = f"Erro HTTP {status} ao consultar Overpass API em {endpoint}."
-                        is_transient = status == 429 or (isinstance(status, int) and status >= 500)
-                        if is_transient and attempt < self.max_retries_per_endpoint:
-                            await asyncio.sleep(self._compute_backoff(attempt))
-                        else:
-                            break
-                    except httpx.RequestError as exc:
-                        last_error = f"Falha de rede ao consultar Overpass API em {endpoint}: {exc}"
-                        if attempt < self.max_retries_per_endpoint:
-                            await asyncio.sleep(self._compute_backoff(attempt))
-                        else:
-                            break
-                    except ValueError as exc:
-                        raise ProviderError("Resposta JSON inválida da Overpass API.") from exc
+            for ql in queries_to_try:
+                for endpoint in self.endpoints:
+                    for attempt in range(1, self.max_retries_per_endpoint + 1):
+                        try:
+                            response = await client.post(endpoint, data={"data": ql})
+                            if response.status_code == 429 or response.status_code >= 500:
+                                raise httpx.HTTPStatusError(
+                                    f"Erro HTTP {response.status_code} ao consultar Overpass API ({endpoint}).",
+                                    request=response.request,
+                                    response=response,
+                                )
+                            response.raise_for_status()
 
-        raise ProviderError(last_error or "Falha ao consultar todos os endpoints da Overpass API.")
+                            if self._is_html_or_xml_response(response):
+                                preview = response.text[:140].replace("\n", " ").strip()
+                                raise ValueError(f"Resposta HTML/XHTML inesperada de {endpoint}: {preview!r}")
+
+                            payload: dict[str, Any] = response.json()
+                            elements = payload.get("elements", [])
+                            places = [
+                                self._element_to_raw_place(elem, default_category=query.category)
+                                for elem in elements
+                                if isinstance(elem, dict)
+                            ]
+                            if places:
+                                return places[: query.limit]
+                            break
+                        except httpx.TimeoutException:
+                            last_error = f"Timeout ao consultar Overpass API em {endpoint}."
+                            if attempt < self.max_retries_per_endpoint:
+                                await asyncio.sleep(self._compute_backoff(attempt))
+                            else:
+                                break
+                        except httpx.HTTPStatusError as exc:
+                            status = exc.response.status_code if exc.response is not None else "desconhecido"
+                            last_error = f"Erro HTTP {status} ao consultar Overpass API em {endpoint}."
+                            is_transient = status == 429 or (isinstance(status, int) and status >= 500)
+                            if is_transient and attempt < self.max_retries_per_endpoint:
+                                await asyncio.sleep(self._compute_backoff(attempt))
+                            else:
+                                break
+                        except httpx.RequestError as exc:
+                            last_error = f"Falha de rede ao consultar Overpass API em {endpoint}: {exc}"
+                            if attempt < self.max_retries_per_endpoint:
+                                await asyncio.sleep(self._compute_backoff(attempt))
+                            else:
+                                break
+                        except ValueError as exc:
+                            last_error = str(exc) or f"Resposta inválida de {endpoint}."
+                            if attempt < self.max_retries_per_endpoint:
+                                await asyncio.sleep(self._compute_backoff(attempt))
+                            else:
+                                break
+
+        if last_error:
+            raise ProviderError(last_error)
+        return []
+
+    @staticmethod
+    def _is_html_or_xml_response(response: httpx.Response) -> bool:
+        ctype = (response.headers.get("content-type") or "").lower()
+        if any(token in ctype for token in ("text/html", "application/xhtml+xml", "text/xml")):
+            return True
+        snippet = response.text.lstrip()[:64].lower()
+        return snippet.startswith(("<!doctype html", "<html", "<?xml"))
+
+    def _build_queries_in_priority_order(self, query: SearchQuery) -> list[str]:
+        ordered: list[str] = []
+        bbox = self._resolve_bbox(query)
+        area_ql = self._build_area_query(query)
+        bbox_ql = self._build_bbox_query(query, bbox) if bbox else None
+
+        if bbox_ql:
+            ordered.append(bbox_ql)
+            ordered.append(area_ql)
+        else:
+            ordered.append(area_ql)
+        return ordered
+
+    def _resolve_bbox(self, query: SearchQuery) -> tuple[float, float, float, float] | None:
+        city_key = query.city.strip().lower()
+        if query.neighborhood:
+            nb_key = (city_key, query.neighborhood.strip().lower())
+            if nb_key in NEIGHBORHOOD_BBOX_FALLBACKS:
+                return NEIGHBORHOOD_BBOX_FALLBACKS[nb_key]
+        return CITY_BBOX_FALLBACKS.get(city_key)
 
     def _compute_backoff(self, attempt: int) -> float:
         exponential = self.base_backoff_seconds * (2 ** (attempt - 1))
         jitter = random.uniform(0.0, self.base_backoff_seconds)
         return exponential + jitter
 
-    def _build_query(self, query: SearchQuery) -> str:
-        area_filters = [f'["name"~"{self._escape_regex(query.city)}",i]']
-        if query.neighborhood:
-            area_filters.append(f'["name"~"{self._escape_regex(query.neighborhood)}",i]')
-        area_filter_str = "".join(area_filters)
-
-        shop_filter = '["shop"~"pet|宠物|pet_grooming",i]'
+    def _shop_filter(self, query: SearchQuery) -> str:
         if query.category == "veterinary":
-            shop_filter = '["amenity"="veterinary"]'
-        elif query.category == "pet_care":
-            shop_filter = '["shop"~"pet|pet_grooming",i]'
+            return '["amenity"="veterinary"]'
+        return '["shop"~"pet|pet_grooming",i]'
 
-        return f"""
-        [out:json][timeout:15];
-        area{area_filter_str}->.searchArea;
-        (
-          node{shop_filter}(area.searchArea);
-          way{shop_filter}(area.searchArea);
-        );
-        out center tags {query.limit};
-        """.strip()
+    def _build_area_query(self, query: SearchQuery) -> str:
+        target_name = query.neighborhood or query.city
+        area_name = self._escape_regex(target_name)
+        shop_filter = self._shop_filter(query)
+
+        return f"""[out:json][timeout:15];
+area["name"~"^{area_name}$",i]->.searchArea;
+(
+  node{shop_filter}(area.searchArea);
+  way{shop_filter}(area.searchArea);
+);
+out center tags {query.limit};"""
+
+    def _build_bbox_query(
+        self,
+        query: SearchQuery,
+        bbox: tuple[float, float, float, float],
+    ) -> str:
+        south, west, north, east = bbox
+        shop_filter = self._shop_filter(query)
+        return f"""[out:json][timeout:15];
+(
+  node{shop_filter}({south},{west},{north},{east});
+  way{shop_filter}({south},{west},{north},{east});
+);
+out center tags {query.limit};"""
 
     @staticmethod
     def _escape_regex(value: str) -> str:

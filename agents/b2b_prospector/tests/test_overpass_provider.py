@@ -132,3 +132,57 @@ async def test_overpass_provider_falls_back_on_502_bad_gateway(monkeypatch) -> N
     assert places[0].name == "Fallback Pet"
     assert "https://bad.example/api" in calls
     assert "https://good.example/api" in calls
+
+
+@pytest.mark.asyncio
+async def test_overpass_provider_detects_xhtml_immediately_and_prioritizes_bbox(monkeypatch) -> None:
+    queries_sent: list[str] = []
+    success_payload = {
+        "elements": [
+            {
+                "type": "node",
+                "id": 909,
+                "lat": -22.924,
+                "lon": -43.233,
+                "tags": {"name": "BBox Pet Tijuca", "shop": "pet"},
+            }
+        ]
+    }
+
+    class XhtmlThenBBoxClient:
+        def __init__(self, *args, **kwargs) -> None:
+            pass
+
+        async def __aenter__(self) -> "XhtmlThenBBoxClient":
+            return self
+
+        async def __aexit__(self, exc_type, exc, tb) -> None:
+            return None
+
+        async def post(self, url: str, data: dict | None = None) -> httpx.Response:
+            ql = (data or {}).get("data", "")
+            queries_sent.append(ql)
+            req = httpx.Request("POST", url)
+            if "xhtml.example" in url:
+                return httpx.Response(
+                    200,
+                    text='<?xml version="1.0" encoding="UTF-8"?><html><body>Busy</body></html>',
+                    headers={"content-type": "text/html; charset=utf-8"},
+                    request=req,
+                )
+            return httpx.Response(200, json=success_payload, request=req)
+
+    monkeypatch.setattr(httpx, "AsyncClient", XhtmlThenBBoxClient)
+
+    provider = OverpassProvider(
+        endpoints=["https://xhtml.example/api", "https://json.example/api"],
+        max_retries_per_endpoint=1,
+        base_backoff_seconds=0.01,
+    )
+    query = SearchQuery(city="Rio de Janeiro", neighborhood="Tijuca", category="pet_shop", limit=5)
+    places = await provider.search(query)
+
+    assert len(places) == 1
+    assert places[0].name == "BBox Pet Tijuca"
+    # A primeira query enviada deve ser o bbox mapeado da Tijuca (-22.955,-43.275,-22.905,-43.215)
+    assert "-22.955,-43.275,-22.905,-43.215" in queries_sent[0]
