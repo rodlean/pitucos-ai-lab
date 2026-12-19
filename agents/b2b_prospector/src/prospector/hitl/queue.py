@@ -49,20 +49,25 @@ def build_hitl_queue(
     items: list[HITLQueueItem] = []
     for dedup_key, lead in deduped:
         qualification = _call_qualify_lead(lead, reference_keys)
-        has_contact = bool(
-            (lead.place.phone and lead.place.phone.strip())
-            or (lead.website_data and lead.website_data.found_emails)
+        has_phone = bool(lead.place.phone and lead.place.phone.strip())
+        has_site_email = bool(lead.website_data and lead.website_data.found_emails)
+        has_direct_email = bool(
+            (lead.place.email and not lead.place.possible_accounting_email) or has_site_email
         )
+        has_contact = has_phone or has_direct_email
+
         fit_score = qualification.fit_score
+        acct_note = " (e-mail com indicio de contabilidade)" if lead.place.possible_accounting_email else ""
+
         if fit_score < 40 and not has_contact:
             hitl_status = "discarded"
-            decision_reason = f"Fit score baixo ({fit_score}) sem canal de contato direto."
+            decision_reason = f"Fit score baixo ({fit_score}) sem canal de contato direto{acct_note}."
         elif has_contact and fit_score >= 40:
             hitl_status = "approved_for_review"
-            decision_reason = f"Fit score adequado ({fit_score}) com canal de contato disponivel."
+            decision_reason = f"Fit score adequado ({fit_score}) com canal de contato disponivel{acct_note}."
         else:
             hitl_status = "needs_manual_check"
-            decision_reason = f"Fit score {fit_score} requer verificacao manual de fit ou contato."
+            decision_reason = f"Fit score {fit_score} requer verificacao manual de fit ou contato{acct_note}."
 
         items.append(
             HITLQueueItem(
@@ -94,17 +99,19 @@ def export_queue_csv(items: Iterable[HITLQueueItem], output_path: str | Path) ->
         place = item.lead.place
         qual = item.qualification
         summary_text = (
-            getattr(qual, "rationale", None)
-            or getattr(qual, "draft_message", None)
+            getattr(qual, "draft_message", None)
             or " | ".join(getattr(qual, "observed_facts", []) or [])
         )
         rows.append(
             {
                 "name": place.name,
                 "category": place.category,
+                "porte": place.porte,
                 "neighborhood": place.neighborhood,
                 "city": place.city,
                 "phone": place.phone,
+                "email": place.email,
+                "possible_accounting_email": place.possible_accounting_email,
                 "website": place.website,
                 "fit_score": qual.fit_score,
                 "recommended_channel": qual.recommended_channel,
@@ -117,9 +124,12 @@ def export_queue_csv(items: Iterable[HITLQueueItem], output_path: str | Path) ->
     fieldnames = [
         "name",
         "category",
+        "porte",
         "neighborhood",
         "city",
         "phone",
+        "email",
+        "possible_accounting_email",
         "website",
         "fit_score",
         "recommended_channel",

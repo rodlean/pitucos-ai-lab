@@ -1,0 +1,422 @@
+[
+  {
+    "dedup_key": "42.884.068 mariana dos santos alves|avenida maria teresa, 260|campo grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42884068000120",
+        "name": "42.884.068 MARIANA DOS SANTOS ALVES",
+        "category": "pet_shop",
+        "address": "AVENIDA MARIA TERESA, 260",
+        "neighborhood": "CAMPO GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24178922",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "42.916.745 danielle vaz cristo|avenida djalma ribeiro, s/n|barra da tijuca",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42916745000145",
+        "name": "42.916.745 DANIELLE VAZ CRISTO",
+        "category": "pet_shop",
+        "address": "AVENIDA DJALMA RIBEIRO, S/N",
+        "neighborhood": "BARRA DA TIJUCA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 35027903",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "humberto de sa monteiro lopes 09799280796|rua buarque de macedo, 28|flamengo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42834054000100",
+        "name": "HUMBERTO DE SA MONTEIRO LOPES 09799280796",
+        "category": "pet_shop",
+        "address": "RUA BUARQUE DE MACEDO, 28",
+        "neighborhood": "FLAMENGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82211619",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "christian de oliveira ribeiro 19752694705|rua jose ciraudo, sn|paciencia",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42849757000102",
+        "name": "CHRISTIAN DE OLIVEIRA RIBEIRO 19752694705",
+        "category": "pet_shop",
+        "address": "RUA JOSE CIRAUDO, SN",
+        "neighborhood": "PACIENCIA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 85472100",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "zele clinica veterinaria ltda|rua japoara, 53|ricardo de albuquerque",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42864948000135",
+        "name": "ZELE CLINICA VETERINARIA LTDA",
+        "category": "pet_shop",
+        "address": "RUA JAPOARA, 53",
+        "neighborhood": "RICARDO DE ALBUQUERQUE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 97853790",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "ariane de oliveira gomes 18535781773|rua arquiteto, 115|recreio dos bandeirantes",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42929404000104",
+        "name": "ARIANE DE OLIVEIRA GOMES 18535781773",
+        "category": "pet_shop",
+        "address": "RUA ARQUITETO, 115",
+        "neighborhood": "RECREIO DOS BANDEIRANTES",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 68830062",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "marcelo bernardes machado 05915785735|rua joaquim silva, 31|jacare",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42960368000141",
+        "name": "MARCELO BERNARDES MACHADO 05915785735",
+        "category": "pet_shop",
+        "address": "RUA JOAQUIM SILVA, 31",
+        "neighborhood": "JACARE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 72733252",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "marcia rodrigues costa da silva duarte 01332677762|estrada da posse, 648|santissimo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42990453000152",
+        "name": "MARCIA RODRIGUES COSTA DA SILVA DUARTE 01332677762",
+        "category": "pet_shop",
+        "address": "ESTRADA DA POSSE, 648",
+        "neighborhood": "SANTISSIMO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 75370484",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.035.996 camille eduarda tavares cardoso neves|rua voluntarios da patria - de 241 a 339 - lado impar, 305|botafogo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43035996000183",
+        "name": "43.035.996 CAMILLE EDUARDA TAVARES CARDOSO NEVES",
+        "category": "pet_shop",
+        "address": "RUA VOLUNTARIOS DA PATRIA - DE 241 A 339 - LADO IMPAR, 305",
+        "neighborhood": "BOTAFOGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 87766604",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "belay pet shop|rua do trigo, 00081|penha circular",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43140145000109",
+        "name": "BELAY PET SHOP",
+        "category": "pet_shop",
+        "address": "RUA DO TRIGO, 00081",
+        "neighborhood": "PENHA CIRCULAR",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 35577726",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "global pet|estrada do quitungo, 01371|braz de pina",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43151335000113",
+        "name": "GLOBAL PET",
+        "category": "pet_shop",
+        "address": "ESTRADA DO QUITUNGO, 01371",
+        "neighborhood": "BRAZ DE PINA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82646392",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "ivan paulo melnek 29604586807|avenida epitacio pessoa, 02800|lagoa",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43157504000122",
+        "name": "IVAN PAULO MELNEK 29604586807",
+        "category": "pet_shop",
+        "address": "AVENIDA EPITACIO PESSOA, 02800",
+        "neighborhood": "LAGOA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 92682897",
+        "website": null,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 47,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": ""
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (47) com canal de contato disponivel."
+  }
+]

@@ -19,6 +19,24 @@ def _normalize(value: str | None) -> str:
     return " ".join(cleaned.casefold().split())
 
 
+def _is_strong_reference_key(key: str) -> bool:
+    tokens = key.split()
+    if len(tokens) >= 2 and len(key) >= 8:
+        return True
+    if len(tokens) == 1 and len(key) >= 10:
+        return True
+    return False
+
+
+def _matches_reference_key(candidate: str, key: str) -> bool:
+    if not candidate or not key or not _is_strong_reference_key(key):
+        return False
+    if candidate == key:
+        return True
+    pattern = rf"(?:^|\s){re.escape(key)}(?:$|\s)"
+    return bool(re.search(pattern, candidate))
+
+
 def load_reference_keys(reference_path: str | Path | None = None) -> set[str]:
     """Carrega chaves normalizadas de clientes/prospects de referencia para cruzamento."""
     path = Path(reference_path) if reference_path else Path("data/reference/pitucos_clientes_referencia.json")
@@ -38,11 +56,11 @@ def load_reference_keys(reference_path: str | Path | None = None) -> set[str]:
             if isinstance(raw_keys, list):
                 for k in raw_keys:
                     nk = _normalize(str(k))
-                    if len(nk) >= 3:
+                    if _is_strong_reference_key(nk):
                         keys.add(nk)
             for field in ("nome_exibicao", "loja", "razao_social", "cliente_pivot"):
                 nk = _normalize(item.get(field))
-                if len(nk) >= 3:
+                if _is_strong_reference_key(nk):
                     keys.add(nk)
     return keys
 
@@ -55,7 +73,9 @@ def qualify_lead(
     place = lead.place
     website = lead.website_data
     signals = set(website.detected_signals) if website else set()
-    emails = website.found_emails if website else []
+    site_emails = website.found_emails if website else []
+    place_email = (place.email or "").strip() or None
+    all_emails = list(dict.fromkeys([*(place_email and [place_email] or []), *site_emails]))
 
     fit_score = 0
     facts: list[str] = []
@@ -75,7 +95,16 @@ def qualify_lead(
         fit_score += 5
         facts.append("Categoria nao especificada ou desconhecida.")
 
-    # 2. Sinais extraidos do site (alinhamento com alimentacao natural e canais)
+    # 2. Porte empresarial (quando disponivel via CNPJ)
+    porte_norm = _normalize(place.porte)
+    if porte_norm in {"me", "epp", "mei"}:
+        fit_score += 5
+        facts.append(f"Porte {place.porte} alinhado ao perfil de pet shop independente/pequeno.")
+        opportunities.append("Oferta de entrada acessivel com giro rapido e margem atrativa.")
+    elif porte_norm and porte_norm != "nao informado":
+        facts.append(f"Porte registrado como {place.porte}.")
+
+    # 3. Sinais extraidos do site (alinhamento com alimentacao natural e canais)
     if "natural_food" in signals:
         fit_score += 30
         facts.append("Site menciona termos ligados a produtos naturais/artesanais.")
@@ -93,7 +122,7 @@ def qualify_lead(
         facts.append("Site possui sinais de loja virtual/delivery.")
         opportunities.append("Potencial para combos recorrentes e kits digitais.")
 
-    # 3. Praca geografica (calibrada com base historica em RJ e SP)
+    # 4. Praca geografica (calibrada com base historica em RJ e SP)
     city_norm = _normalize(place.city)
     if city_norm in _PRIORITY_CITIES:
         fit_score += 12
@@ -102,22 +131,31 @@ def qualify_lead(
         fit_score += 5
         facts.append(f"Cidade fora do nucleo principal ({place.city}); avaliar frete/volume.")
 
-    # 4. Disponibilidade de canais de contato
+    # 5. Disponibilidade e qualidade dos canais de contato
     has_phone = bool(place.phone and place.phone.strip())
-    has_email = bool(emails)
+    has_direct_email = bool(all_emails) and not place.possible_accounting_email
+
     if has_phone:
         fit_score += 5
         facts.append("Telefone disponivel para contato direto/WhatsApp.")
-    if has_email:
+    if has_direct_email:
         fit_score += 5
-        facts.append("E-mail encontrado no site.")
+        facts.append("E-mail de contato disponivel.")
+    elif place.possible_accounting_email:
+        facts.append("E-mail cadastral com indicio de escritorio de contabilidade; priorizar telefone/WhatsApp ou validacao direta.")
+        opportunities.append("Confirmar contato direto com responsavel da loja antes de envio comercial por e-mail.")
 
-    # 5. Cruzamento opcional com a base de referencia local da Pitucos Natural
-    norm_place_name = _normalize(place.name)
-    if reference_keys and norm_place_name:
-        if norm_place_name in reference_keys or any(
-            len(k) >= 6 and (k in norm_place_name or norm_place_name in k) for k in reference_keys
-        ):
+    # 6. Cruzamento opcional com a base de referencia local da Pitucos Natural
+    candidate_names = [_normalize(place.name), _normalize(place.razao_social)]
+    if reference_keys and any(candidate_names):
+        matched = False
+        for cand in candidate_names:
+            if not cand:
+                continue
+            if any(_matches_reference_key(cand, k) for k in reference_keys):
+                matched = True
+                break
+        if matched:
             fit_score += 10
             facts.append("Correspondencia encontrada na base de referencia local da Pitucos Natural.")
             opportunities.append("Cruzar historico de compras/recorrencia antes da abordagem.")
@@ -128,7 +166,7 @@ def qualify_lead(
     fit_score = max(0, min(100, fit_score))
 
     channel: RecommendedChannel
-    if has_email:
+    if has_direct_email:
         channel = "email"
     elif has_phone:
         channel = "phone_or_whatsapp"
@@ -137,26 +175,17 @@ def qualify_lead(
     else:
         channel = "none"
 
-    if fit_score >= 70:
-        priority = "alta"
-    elif fit_score >= 40:
-        priority = "media"
-    else:
-        priority = "baixa"
-
-    rationale = (
-        f"Score {fit_score}/100 (prioridade {priority}). "
-        f"Sinais: {sorted(signals) if signals else ['nenhum']}; "
-        f"contatos: {'telefone' if has_phone else '-'}/{'email' if has_email else '-'}; "
-        f"canal sugerido: {channel}."
+    draft_message = (
+        f"Ola, equipe da {place.name}! Tudo bem? Sou da Pitucos Natural, "
+        f"trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. "
+        f"Podemos enviar nosso catalogo e condicoes para {place.city or 'sua regiao'}?"
     )
 
     return QualificationResult(
         fit_score=fit_score,
-        priority=priority,
-        recommended_channel=channel,
-        rationale=rationale,
-        key_facts=facts,
-        opportunities=opportunities,
+        observed_facts=facts,
+        inferred_opportunities=opportunities,
         suggested_catalog=catalog,
+        recommended_channel=channel,
+        draft_message=draft_message,
     )

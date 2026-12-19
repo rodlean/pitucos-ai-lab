@@ -35,16 +35,42 @@ class RawPlace(BaseModel):
     city: str | None = None
     phone: str | None = None
     website: str | None = None
+    email: str | None = None
+    razao_social: str | None = None
+    porte: str | None = None
+    cnae_principal: str | None = None
+    possible_accounting_email: bool = False
     latitude: float | None = Field(default=None, ge=-90.0, le=90.0)
     longitude: float | None = Field(default=None, ge=-180.0, le=180.0)
 
-    @field_validator("name", "address", "neighborhood", "city", "phone", "website", mode="before")
+    @field_validator(
+        "name",
+        "address",
+        "neighborhood",
+        "city",
+        "phone",
+        "website",
+        "email",
+        "razao_social",
+        "porte",
+        "cnae_principal",
+        mode="before",
+    )
     @classmethod
     def _normalize_optional_str(cls, v: object) -> object:
         if isinstance(v, str):
             cleaned = " ".join(v.strip().split())
             return cleaned or None
         return v
+
+    @field_validator("possible_accounting_email", mode="before")
+    @classmethod
+    def _normalize_accounting_flag(cls, v: object) -> bool:
+        if isinstance(v, bool):
+            return v
+        if isinstance(v, str):
+            return v.strip().casefold() in {"1", "true", "sim", "yes"}
+        return bool(v)
 
     @field_validator("website")
     @classmethod

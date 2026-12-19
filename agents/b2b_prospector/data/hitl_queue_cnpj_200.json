@@ -1,0 +1,2788 @@
+[
+  {
+    "dedup_key": "joao paulo cavalcanti da hora 12893417701|rua clarimundo de melo, 425|piedade",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41328454000173",
+        "name": "JOAO PAULO CAVALCANTI DA HORA 12893417701",
+        "category": "pet_shop",
+        "address": "RUA CLARIMUNDO DE MELO, 425",
+        "neighborhood": "PIEDADE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 26877399",
+        "website": null,
+        "email": "JP.EDEN@HOTMAIL.COM",
+        "razao_social": "JOAO PAULO CAVALCANTI DA HORA 12893417701",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JOAO PAULO CAVALCANTI DA HORA 12893417701! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "jose roberto faustino gomes 06486544430|rua quiririm, 1249|vila valqueire",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41331473000159",
+        "name": "JOSE ROBERTO FAUSTINO GOMES 06486544430",
+        "category": "pet_shop",
+        "address": "RUA QUIRIRIM, 1249",
+        "neighborhood": "VILA VALQUEIRE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 94969132",
+        "website": null,
+        "email": "CARLINHOS.OLIVEIRA.1955@GMAIL.COM",
+        "razao_social": "JOSE ROBERTO FAUSTINO GOMES 06486544430",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JOSE ROBERTO FAUSTINO GOMES 06486544430! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "41.376.723 isailson costa xavier|rua silva neto, 277|realengo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41376723000177",
+        "name": "41.376.723 ISAILSON COSTA XAVIER",
+        "category": "pet_shop",
+        "address": "RUA SILVA NETO, 277",
+        "neighborhood": "REALENGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 93493683",
+        "website": null,
+        "email": "TIFFANY_XAVIERCRUZ@HOTMAIL.COM",
+        "razao_social": "41.376.723 ISAILSON COSTA XAVIER",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 41.376.723 ISAILSON COSTA XAVIER! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "show das racoes|avenida geremario dantas, 00160|tanque",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41406238000107",
+        "name": "SHOW DAS RACOES",
+        "category": "pet_shop",
+        "address": "AVENIDA GEREMARIO DANTAS, 00160",
+        "neighborhood": "TANQUE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 35660935",
+        "website": null,
+        "email": "DAVID_CAPITAO@HOTMAIL.COM",
+        "razao_social": "PERILLI PET TANQUE LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da SHOW DAS RACOES! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "felicia ellen coelho barbosa 07633504781|rua maia lacerda, 637|estacio",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41436003000150",
+        "name": "FELICIA ELLEN COELHO BARBOSA 07633504781",
+        "category": "pet_shop",
+        "address": "RUA MAIA LACERDA, 637",
+        "neighborhood": "ESTACIO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 22738592",
+        "website": null,
+        "email": "F.ELLENCOELHO@GMAIL.COM",
+        "razao_social": "FELICIA ELLEN COELHO BARBOSA 07633504781",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da FELICIA ELLEN COELHO BARBOSA 07633504781! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "vilenilson moreira de sousa 01032822384|rua amparo, 14|anil",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41562474000104",
+        "name": "VILENILSON MOREIRA DE SOUSA 01032822384",
+        "category": "pet_shop",
+        "address": "RUA AMPARO, 14",
+        "neighborhood": "ANIL",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 32580462",
+        "website": null,
+        "email": "VILASOUSA09@GMAIL.COM",
+        "razao_social": "VILENILSON MOREIRA DE SOUSA 01032822384",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da VILENILSON MOREIRA DE SOUSA 01032822384! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "helen renata eufrazio ghisi 88920011915|rua carmem dias campos, 72|portuguesa",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41586984000111",
+        "name": "HELEN RENATA EUFRAZIO GHISI 88920011915",
+        "category": "pet_shop",
+        "address": "RUA CARMEM DIAS CAMPOS, 72",
+        "neighborhood": "PORTUGUESA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 33536393",
+        "website": null,
+        "email": "HELENRENATA@BOL.COM.BR",
+        "razao_social": "HELEN RENATA EUFRAZIO GHISI 88920011915",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da HELEN RENATA EUFRAZIO GHISI 88920011915! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "daniella martinho lima de amorim 07912490779|rua oliveira melo, 433|cordovil",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41588391000194",
+        "name": "DANIELLA MARTINHO LIMA DE AMORIM 07912490779",
+        "category": "pet_shop",
+        "address": "RUA OLIVEIRA MELO, 433",
+        "neighborhood": "CORDOVIL",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 81903208",
+        "website": null,
+        "email": "GABRIELMARTINHO160@GMAIL.COM",
+        "razao_social": "DANIELLA MARTINHO LIMA DE AMORIM 07912490779",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da DANIELLA MARTINHO LIMA DE AMORIM 07912490779! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "gesilane monteiro pinheiro 17053445771|rua giudita reale, 204|anchieta",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41608534000182",
+        "name": "GESILANE MONTEIRO PINHEIRO 17053445771",
+        "category": "pet_shop",
+        "address": "RUA GIUDITA REALE, 204",
+        "neighborhood": "ANCHIETA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 96808020",
+        "website": null,
+        "email": "OLIVEIRASIQUEIRARAMOS29@GMAIL.COM",
+        "razao_social": "GESILANE MONTEIRO PINHEIRO 17053445771",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da GESILANE MONTEIRO PINHEIRO 17053445771! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "cristina faria magalhaes 11990083706|rua clarimundo de melo, 810|quintino bocaiuva",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41613177000140",
+        "name": "CRISTINA FARIA MAGALHAES 11990083706",
+        "category": "pet_shop",
+        "address": "RUA CLARIMUNDO DE MELO, 810",
+        "neighborhood": "QUINTINO BOCAIUVA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 38998769",
+        "website": null,
+        "email": "CRSTINAFARIA678@GMAIL.COM",
+        "razao_social": "CRISTINA FARIA MAGALHAES 11990083706",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da CRISTINA FARIA MAGALHAES 11990083706! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "prabicho|avenida marechal camara, 00160|centro",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41619819000119",
+        "name": "PRABICHO",
+        "category": "pet_shop",
+        "address": "AVENIDA MARECHAL CAMARA, 00160",
+        "neighborhood": "CENTRO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 22 38532111",
+        "website": null,
+        "email": "CADASTRO2@UNITECPADUA.COM.BR",
+        "razao_social": "TRS PRESTADORA DE SERVICOS LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PRABICHO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "41.640.262 aline silva do nascimento|estrada do portela, 490|turiacu",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41640262000106",
+        "name": "41.640.262 ALINE SILVA DO NASCIMENTO",
+        "category": "pet_shop",
+        "address": "ESTRADA DO PORTELA, 490",
+        "neighborhood": "TURIACU",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 34962137",
+        "website": null,
+        "email": "PATRULHADOSPETS498@GMAIL.COM",
+        "razao_social": "41.640.262 ALINE SILVA DO NASCIMENTO",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 41.640.262 ALINE SILVA DO NASCIMENTO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "gustavo gomes da silva 06841380347|estrada do itanhanga, 2782|itanhanga",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41666234000150",
+        "name": "GUSTAVO GOMES DA SILVA 06841380347",
+        "category": "pet_shop",
+        "address": "ESTRADA DO ITANHANGA, 2782",
+        "neighborhood": "ITANHANGA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82187023",
+        "website": null,
+        "email": "GUSTAVOGOMESSILVA06@GMAIL.COM",
+        "razao_social": "GUSTAVO GOMES DA SILVA 06841380347",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da GUSTAVO GOMES DA SILVA 06841380347! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "prabicho|estrada da agua grande, 640|iraja",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41732037000191",
+        "name": "PRABICHO",
+        "category": "pet_shop",
+        "address": "ESTRADA DA AGUA GRANDE, 640",
+        "neighborhood": "IRAJA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 66834011",
+        "website": null,
+        "email": "PRABICHOPET01@GMAIL.COM.BR",
+        "razao_social": "PRA BICHO COMERCIO DE RACOES LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PRABICHO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "pra bicho comercio de racoes ltda|rua topazios, 55|rocha miranda",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41732037000604",
+        "name": "PRA BICHO COMERCIO DE RACOES LTDA",
+        "category": "pet_shop",
+        "address": "RUA TOPAZIOS, 55",
+        "neighborhood": "ROCHA MIRANDA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 76615712",
+        "website": null,
+        "email": "PRABICHOPET01@GMAIL.COM.BR",
+        "razao_social": "PRA BICHO COMERCIO DE RACOES LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PRA BICHO COMERCIO DE RACOES LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "pra bicho comercio de racoes ltda|rua moravia, 00095|jardim carioca",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41732037000434",
+        "name": "PRA BICHO COMERCIO DE RACOES LTDA",
+        "category": "pet_shop",
+        "address": "RUA MORAVIA, 00095",
+        "neighborhood": "JARDIM CARIOCA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 76615712",
+        "website": null,
+        "email": "PRABICHOPET01@GMAIL.COM.BR",
+        "razao_social": "PRA BICHO COMERCIO DE RACOES LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PRA BICHO COMERCIO DE RACOES LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "pet shop cantinho dos nenens|rua barao do bom retiro, 01184|engenho novo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41742754000102",
+        "name": "PET SHOP CANTINHO DOS NENENS",
+        "category": "pet_shop",
+        "address": "RUA BARAO DO BOM RETIRO, 01184",
+        "neighborhood": "ENGENHO NOVO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 38898794",
+        "website": null,
+        "email": "EDUARDO.ALVARENGA2@YAHOO.COM.BR",
+        "razao_social": "EA ALVARENGA RACOES",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PET SHOP CANTINHO DOS NENENS! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "rei da racao ltda|estrada do taquaral, 483a|bangu",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "44900602000170",
+        "name": "REI DA RACAO LTDA",
+        "category": "pet_shop",
+        "address": "ESTRADA DO TAQUARAL, 483A",
+        "neighborhood": "BANGU",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 91365035",
+        "website": null,
+        "email": "PC3957847@GMAIL.COM",
+        "razao_social": "REI DA RACAO LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da REI DA RACAO LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "gisele de oliveira azeredo 11196805733|rua nestor de oliveira, 113|santa cruz",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "44907796000136",
+        "name": "GISELE DE OLIVEIRA AZEREDO 11196805733",
+        "category": "pet_shop",
+        "address": "RUA NESTOR DE OLIVEIRA, 113",
+        "neighborhood": "SANTA CRUZ",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 26808165",
+        "website": null,
+        "email": "GISELE-AZEVEDO@HOTMAIL.COM",
+        "razao_social": "GISELE DE OLIVEIRA AZEREDO 11196805733",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da GISELE DE OLIVEIRA AZEREDO 11196805733! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "felipe de souza da silva 05610505704|rua sergio camargo, 123|jacarepagua",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "44970494000102",
+        "name": "FELIPE DE SOUZA DA SILVA 05610505704",
+        "category": "pet_shop",
+        "address": "RUA SERGIO CAMARGO, 123",
+        "neighborhood": "JACAREPAGUA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82815733",
+        "website": null,
+        "email": "FELIPESILVAFSS@GMAIL.COM",
+        "razao_social": "FELIPE DE SOUZA DA SILVA 05610505704",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da FELIPE DE SOUZA DA SILVA 05610505704! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "felipe augusto de araujo maciel 15717298790|rua antonio alves pires, 355|senador camara",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45036918000129",
+        "name": "FELIPE AUGUSTO DE ARAUJO MACIEL 15717298790",
+        "category": "pet_shop",
+        "address": "RUA ANTONIO ALVES PIRES, 355",
+        "neighborhood": "SENADOR CAMARA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 92782742",
+        "website": null,
+        "email": "FAAMACIEL@GMAIL.COM",
+        "razao_social": "FELIPE AUGUSTO DE ARAUJO MACIEL 15717298790",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da FELIPE AUGUSTO DE ARAUJO MACIEL 15717298790! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "vap racoes|estrada da paciencia, 4|paciencia",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45038751000135",
+        "name": "VAP RACOES",
+        "category": "pet_shop",
+        "address": "ESTRADA DA PACIENCIA, 4",
+        "neighborhood": "PACIENCIA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 22 26532410",
+        "website": null,
+        "email": "FERNANDOREZENDEJR@GMAIL.COM",
+        "razao_social": "VAP RACOES LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da VAP RACOES! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "iolanda maria orioli do nascimento 02203653779|avenida ribeiro dantas, 89|bangu",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45064970000199",
+        "name": "IOLANDA MARIA ORIOLI DO NASCIMENTO 02203653779",
+        "category": "pet_shop",
+        "address": "AVENIDA RIBEIRO DANTAS, 89",
+        "neighborhood": "BANGU",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24196203",
+        "website": null,
+        "email": "IOLANDAORIOLI@GMAIL.COM",
+        "razao_social": "IOLANDA MARIA ORIOLI DO NASCIMENTO 02203653779",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da IOLANDA MARIA ORIOLI DO NASCIMENTO 02203653779! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "bruna dias de souza 15687409726|rua alfazema, 29|padre miguel",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45092023000101",
+        "name": "BRUNA DIAS DE SOUZA 15687409726",
+        "category": "pet_shop",
+        "address": "RUA ALFAZEMA, 29",
+        "neighborhood": "PADRE MIGUEL",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 33310053",
+        "website": null,
+        "email": "OLLIOSEUPET@GMAIL.COM",
+        "razao_social": "BRUNA DIAS DE SOUZA 15687409726",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da BRUNA DIAS DE SOUZA 15687409726! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "45.123.025 sebastiao thiago medeiros de oliveira|estrada da agua branca, 2675|realengo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45123025000110",
+        "name": "45.123.025 SEBASTIAO THIAGO MEDEIROS DE OLIVEIRA",
+        "category": "pet_shop",
+        "address": "ESTRADA DA AGUA BRANCA, 2675",
+        "neighborhood": "REALENGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 33328498",
+        "website": null,
+        "email": "STHIAGO.OLIVEIRA84@GMAIL.COM",
+        "razao_social": "45.123.025 SEBASTIAO THIAGO MEDEIROS DE OLIVEIRA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 45.123.025 SEBASTIAO THIAGO MEDEIROS DE OLIVEIRA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "tatiana vicente de andrade 09131381774|rua dona camila, 3|sao cristovao",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45124821000178",
+        "name": "TATIANA VICENTE DE ANDRADE 09131381774",
+        "category": "pet_shop",
+        "address": "RUA DONA CAMILA, 3",
+        "neighborhood": "SAO CRISTOVAO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 96423104",
+        "website": null,
+        "email": "TVICENTE2011@GMAIL.COM",
+        "razao_social": "TATIANA VICENTE DE ANDRADE 09131381774",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da TATIANA VICENTE DE ANDRADE 09131381774! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "45.156.473 nilton ricardo silva|avenida bacaxa, 759|cosmos",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45156473000110",
+        "name": "45.156.473 NILTON RICARDO SILVA",
+        "category": "pet_shop",
+        "address": "AVENIDA BACAXA, 759",
+        "neighborhood": "COSMOS",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 64763486",
+        "website": null,
+        "email": "NILTONRACOES2021@GMAIL.COM",
+        "razao_social": "45.156.473 NILTON RICARDO SILVA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 45.156.473 NILTON RICARDO SILVA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "my pet lux ltda|rua luiz carlos sarolli tec fute, 01355|recreio dos bandeirantes",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45234528000163",
+        "name": "MY PET LUX LTDA",
+        "category": "pet_shop",
+        "address": "RUA LUIZ CARLOS SAROLLI TEC FUTE, 01355",
+        "neighborhood": "RECREIO DOS BANDEIRANTES",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24471182",
+        "website": null,
+        "email": "BELGEN.GERENCIA@GMAIL.COM",
+        "razao_social": "MY PET LUX LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da MY PET LUX LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "andresa ferreira da silva 17239232735|rua jerico, 123|cidade de deus",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45268906000120",
+        "name": "ANDRESA FERREIRA DA SILVA 17239232735",
+        "category": "pet_shop",
+        "address": "RUA JERICO, 123",
+        "neighborhood": "CIDADE DE DEUS",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 85143771",
+        "website": null,
+        "email": "ANDRESAFF_2019@OUTLOOK.COM",
+        "razao_social": "ANDRESA FERREIRA DA SILVA 17239232735",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da ANDRESA FERREIRA DA SILVA 17239232735! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "jorge fazendeiro|rua coronel tamarindo, 04124|senador camara",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45282850000168",
+        "name": "JORGE FAZENDEIRO",
+        "category": "pet_shop",
+        "address": "RUA CORONEL TAMARINDO, 04124",
+        "neighborhood": "SENADOR CAMARA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24316954",
+        "website": null,
+        "email": "DANIELSANTOSCONSULT363@GMAIL.COM",
+        "razao_social": "JORGE FAZENDEIRO RACOES LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JORGE FAZENDEIRO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "aleir sobrinho pereira 12988616752|rua carlos marighela, 11|santa cruz",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45298954000160",
+        "name": "ALEIR SOBRINHO PEREIRA 12988616752",
+        "category": "pet_shop",
+        "address": "RUA CARLOS MARIGHELA, 11",
+        "neighborhood": "SANTA CRUZ",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 85394599",
+        "website": null,
+        "email": "LYKASOBRINHO@GMAIL.COM",
+        "razao_social": "ALEIR SOBRINHO PEREIRA 12988616752",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da ALEIR SOBRINHO PEREIRA 12988616752! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "45.319.681 amanda fernandes de castro barbosa|rua canitar, 198|inhauma",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45319681000193",
+        "name": "45.319.681 AMANDA FERNANDES DE CASTRO BARBOSA",
+        "category": "pet_shop",
+        "address": "RUA CANITAR, 198",
+        "neighborhood": "INHAUMA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 99430852",
+        "website": null,
+        "email": "AMANDAFGCASTRO@HOTMAIL.COM",
+        "razao_social": "45.319.681 AMANDA FERNANDES DE CASTRO BARBOSA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 45.319.681 AMANDA FERNANDES DE CASTRO BARBOSA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "ediane marques 11128438763|rua cilon cunha brum, 580|paciencia",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45364069000132",
+        "name": "EDIANE MARQUES 11128438763",
+        "category": "pet_shop",
+        "address": "RUA CILON CUNHA BRUM, 580",
+        "neighborhood": "PACIENCIA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82253562",
+        "website": null,
+        "email": "EDIANE2J1M@OUTLOOK.COM",
+        "razao_social": "EDIANE MARQUES 11128438763",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da EDIANE MARQUES 11128438763! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "the doogs racoes|rua chapada, 1a|campo grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41920678000170",
+        "name": "THE DOOGS RACOES",
+        "category": "pet_shop",
+        "address": "RUA CHAPADA, 1A",
+        "neighborhood": "CAMPO GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 96595857",
+        "website": null,
+        "email": "TEDDY.DANIEL96@GMAIL.COM",
+        "razao_social": "TEDDY RACOES LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da THE DOOGS RACOES! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "obom pet e veterinaria ltda|estrada dos bandeirantes, 24310|vargem grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "41999550000305",
+        "name": "OBOM PET E VETERINARIA LTDA",
+        "category": "pet_shop",
+        "address": "ESTRADA DOS BANDEIRANTES, 24310",
+        "neighborhood": "VARGEM GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24177731",
+        "website": null,
+        "email": "ANGELICA.FULY@EMANUELCENTER.COM",
+        "razao_social": "OBOM PET E VETERINARIA LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da OBOM PET E VETERINARIA LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "42.154.630 ricardo pinto sabroza|rua jorge figueiredo, 598|anil",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42154630000160",
+        "name": "42.154.630 RICARDO PINTO SABROZA",
+        "category": "pet_shop",
+        "address": "RUA JORGE FIGUEIREDO, 598",
+        "neighborhood": "ANIL",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24257159",
+        "website": null,
+        "email": "RPSABROZA@GMAIL.COM",
+        "razao_social": "42.154.630 RICARDO PINTO SABROZA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 42.154.630 RICARDO PINTO SABROZA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "curio das vargens pet shop comercio de artigos e alimentos para animais ltda|estrada dos bandeirantes, 23675|vargem grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42226078000179",
+        "name": "CURIO DAS VARGENS PET SHOP COMERCIO DE ARTIGOS E ALIMENTOS PARA ANIMAIS LTDA",
+        "category": "pet_shop",
+        "address": "ESTRADA DOS BANDEIRANTES, 23675",
+        "neighborhood": "VARGEM GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 81555351",
+        "website": null,
+        "email": "ALBERTOFERREIRA10@HOTMAIL.COM",
+        "razao_social": "CURIO DAS VARGENS PET SHOP COMERCIO DE ARTIGOS E ALIMENTOS PARA ANIMAIS LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da CURIO DAS VARGENS PET SHOP COMERCIO DE ARTIGOS E ALIMENTOS PARA ANIMAIS LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "johnaves comercio ltda|rua serra dourada, 00260|vargem grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42247532000178",
+        "name": "JOHNAVES COMERCIO LTDA",
+        "category": "pet_shop",
+        "address": "RUA SERRA DOURADA, 00260",
+        "neighborhood": "VARGEM GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 39005587",
+        "website": null,
+        "email": "JOHNAVES@TECMETAL.COM.BR",
+        "razao_social": "JOHNAVES COMERCIO LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JOHNAVES COMERCIO LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "42.254.165 christiane fernandes lourenco requiao|rua padre manuel da nobrega, 285|quintino bocaiuva",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "42254165000130",
+        "name": "42.254.165 CHRISTIANE FERNANDES LOURENCO REQUIAO",
+        "category": "pet_shop",
+        "address": "RUA PADRE MANUEL DA NOBREGA, 285",
+        "neighborhood": "QUINTINO BOCAIUVA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 99673929",
+        "website": null,
+        "email": "JT.GONCALVES111985@GMAIL.COM",
+        "razao_social": "42.254.165 CHRISTIANE FERNANDES LOURENCO REQUIAO",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 42.254.165 CHRISTIANE FERNANDES LOURENCO REQUIAO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "dra's vets clinica veterinaria|rua carumbe, 00155|realengo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45512115000101",
+        "name": "DRA'S VETS CLINICA VETERINARIA",
+        "category": "pet_shop",
+        "address": "RUA CARUMBE, 00155",
+        "neighborhood": "REALENGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 71208185",
+        "website": null,
+        "email": "DRASVETS@HOTMAIL.COM",
+        "razao_social": "MMS CLINICA VETERINARIA LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da DRA'S VETS CLINICA VETERINARIA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "john ferreira de lima 13125723701|estrada de jacarepagua, 7187|freguesia (jacarepagua)",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45559635000161",
+        "name": "JOHN FERREIRA DE LIMA 13125723701",
+        "category": "pet_shop",
+        "address": "ESTRADA DE JACAREPAGUA, 7187",
+        "neighborhood": "FREGUESIA (JACAREPAGUA)",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82579123",
+        "website": null,
+        "email": "LENDARIOSDOSPASSAROS@GMAIL.COM",
+        "razao_social": "JOHN FERREIRA DE LIMA 13125723701",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JOHN FERREIRA DE LIMA 13125723701! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "45.613.998 wesley paulo rodrigues dos reis|rua moraes pinheiro, 479|ricardo de albuquerque",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45613998000138",
+        "name": "45.613.998 WESLEY PAULO RODRIGUES DOS REIS",
+        "category": "pet_shop",
+        "address": "RUA MORAES PINHEIRO, 479",
+        "neighborhood": "RICARDO DE ALBUQUERQUE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 31286521",
+        "website": null,
+        "email": "BAGANGO_27@YAHOO.COM.BR",
+        "razao_social": "45.613.998 WESLEY PAULO RODRIGUES DOS REIS",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 45.613.998 WESLEY PAULO RODRIGUES DOS REIS! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "falcao pet|rua frederico quartarolli, 360|recreio dos bandeirantes",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45727251000100",
+        "name": "FALCAO PET",
+        "category": "pet_shop",
+        "address": "RUA FREDERICO QUARTAROLLI, 360",
+        "neighborhood": "RECREIO DOS BANDEIRANTES",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 33611425",
+        "website": null,
+        "email": "FALCAOCRDC@GMAIL.COM",
+        "razao_social": "G T COMERCIO DE RACOES LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da FALCAO PET! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "45.742.703 sandra de freitas|rua espera feliz, 15|inhoaiba",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45742703000123",
+        "name": "45.742.703 SANDRA DE FREITAS",
+        "category": "pet_shop",
+        "address": "RUA ESPERA FELIZ, 15",
+        "neighborhood": "INHOAIBA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 68131567",
+        "website": null,
+        "email": "VOVO.COCOSA@GMAIL.COM",
+        "razao_social": "45.742.703 SANDRA DE FREITAS",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 45.742.703 SANDRA DE FREITAS! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "pet-animania|rua real grandeza, 00004|botafogo",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45788656000159",
+        "name": "PET-ANIMANIA",
+        "category": "pet_shop",
+        "address": "RUA REAL GRANDEZA, 00004",
+        "neighborhood": "BOTAFOGO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 83443594",
+        "website": null,
+        "email": "PAULOMIGUELRJ@GMAIL.COM",
+        "razao_social": "PET_ANIMANIA VENDAS & SERVICOS LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da PET-ANIMANIA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "aconchego pet|rua nelson da fonseca, 414|senador camara",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45845035000160",
+        "name": "ACONCHEGO PET",
+        "category": "pet_shop",
+        "address": "RUA NELSON DA FONSECA, 414",
+        "neighborhood": "SENADOR CAMARA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 70474024",
+        "website": null,
+        "email": "KELLYCRISTINI1@YAHOO.COM.BR",
+        "razao_social": "K C MORAIS DE JESUS COMERCIO VAREJISTA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da ACONCHEGO PET! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "joao gabriel lima dos santos moura 16948258760|estrada adhemar bebiano, 4341|engenho da rainha",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45927371000151",
+        "name": "JOAO GABRIEL LIMA DOS SANTOS MOURA 16948258760",
+        "category": "pet_shop",
+        "address": "ESTRADA ADHEMAR BEBIANO, 4341",
+        "neighborhood": "ENGENHO DA RAINHA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 96196059",
+        "website": null,
+        "email": "JMOURA.LIMA09@GMAIL.COM",
+        "razao_social": "JOAO GABRIEL LIMA DOS SANTOS MOURA 16948258760",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da JOAO GABRIEL LIMA DOS SANTOS MOURA 16948258760! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "canzoada e bichanada pet shop|rua aquidaba, 00628|lins de vasconcelos",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43345929000165",
+        "name": "CANZOADA E BICHANADA PET SHOP",
+        "category": "pet_shop",
+        "address": "RUA AQUIDABA, 00628",
+        "neighborhood": "LINS DE VASCONCELOS",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 30821094",
+        "website": null,
+        "email": "AISMAL@AISMAL.COM.BR",
+        "razao_social": "CANZOADA E BICHANADA PET SHOP LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da CANZOADA E BICHANADA PET SHOP! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.369.541 fernanda de amorim oliveira|rua barao de mesquita, 376|tijuca",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43369541000102",
+        "name": "43.369.541 FERNANDA DE AMORIM OLIVEIRA",
+        "category": "pet_shop",
+        "address": "RUA BARAO DE MESQUITA, 376",
+        "neighborhood": "TIJUCA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 82144215",
+        "website": null,
+        "email": "NANDAAO@GMAIL.COM",
+        "razao_social": "43.369.541 FERNANDA DE AMORIM OLIVEIRA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.369.541 FERNANDA DE AMORIM OLIVEIRA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.389.082 andre luiz marchesini marmello|rua obidos, 283|bento ribeiro",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43389082000110",
+        "name": "43.389.082 ANDRE LUIZ MARCHESINI MARMELLO",
+        "category": "pet_shop",
+        "address": "RUA OBIDOS, 283",
+        "neighborhood": "BENTO RIBEIRO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24501912",
+        "website": null,
+        "email": "MANIACOSPORPETSTORE@GMAIL.COM",
+        "razao_social": "43.389.082 ANDRE LUIZ MARCHESINI MARMELLO",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.389.082 ANDRE LUIZ MARCHESINI MARMELLO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "popular racoes|avenida joao xxiii, 1585|santa cruz",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43405436000173",
+        "name": "POPULAR RACOES",
+        "category": "pet_shop",
+        "address": "AVENIDA JOAO XXIII, 1585",
+        "neighborhood": "SANTA CRUZ",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 69385634",
+        "website": null,
+        "email": "BETO2008.FERNADES@GMAIL.COM",
+        "razao_social": "POPULAR RACOES DO GUANDU LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da POPULAR RACOES! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.417.619 isabella patriota figueiredo rio|rua aluisio marques, 20|guaratiba",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43417619000109",
+        "name": "43.417.619 ISABELLA PATRIOTA FIGUEIREDO RIO",
+        "category": "pet_shop",
+        "address": "RUA ALUISIO MARQUES, 20",
+        "neighborhood": "GUARATIBA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 15 99855138",
+        "website": null,
+        "email": "ISAPATRIOTA13@GMAIL.COM",
+        "razao_social": "43.417.619 ISABELLA PATRIOTA FIGUEIREDO RIO",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.417.619 ISABELLA PATRIOTA FIGUEIREDO RIO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.429.072 aline ribeiro maia|rua nova brasilia, 35|bonsucesso",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43429072000161",
+        "name": "43.429.072 ALINE RIBEIRO MAIA",
+        "category": "pet_shop",
+        "address": "RUA NOVA BRASILIA, 35",
+        "neighborhood": "BONSUCESSO",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 99963519",
+        "website": null,
+        "email": "ALINERMAIIA@GMAIL.COM",
+        "razao_social": "43.429.072 ALINE RIBEIRO MAIA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.429.072 ALINE RIBEIRO MAIA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "tatiane rocha marques de miranda 05553435706|rua pereira frazao, 286|praca seca",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43454514000120",
+        "name": "TATIANE ROCHA MARQUES DE MIRANDA 05553435706",
+        "category": "pet_shop",
+        "address": "RUA PEREIRA FRAZAO, 286",
+        "neighborhood": "PRACA SECA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 81785218",
+        "website": null,
+        "email": "THATYROCHA_RIO@YAHOO.COM.BR",
+        "razao_social": "TATIANE ROCHA MARQUES DE MIRANDA 05553435706",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da TATIANE ROCHA MARQUES DE MIRANDA 05553435706! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.456.801 diogo virginio dos santos|rua manhuacu, 509|vargem grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43456801000179",
+        "name": "43.456.801 DIOGO VIRGINIO DOS SANTOS",
+        "category": "pet_shop",
+        "address": "RUA MANHUACU, 509",
+        "neighborhood": "VARGEM GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 92598784",
+        "website": null,
+        "email": "DIOGOZAYD@GMAIL.COM",
+        "razao_social": "43.456.801 DIOGO VIRGINIO DOS SANTOS",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.456.801 DIOGO VIRGINIO DOS SANTOS! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "43.570.989 luciano santos de carvalho|estrada do guandu, 899|campo grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "43570989000181",
+        "name": "43.570.989 LUCIANO SANTOS DE CARVALHO",
+        "category": "pet_shop",
+        "address": "ESTRADA DO GUANDU, 899",
+        "neighborhood": "CAMPO GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 97803117",
+        "website": null,
+        "email": "LUCIANO864@GMAIL.COM",
+        "razao_social": "43.570.989 LUCIANO SANTOS DE CARVALHO",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": false,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 57,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail de contato disponivel."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "email",
+      "draft_message": "Ola, equipe da 43.570.989 LUCIANO SANTOS DE CARVALHO! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (57) com canal de contato disponivel."
+  },
+  {
+    "dedup_key": "inova pet campo grande|estrada carvalho ramos, 45303|campo grande",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "44980743000140",
+        "name": "INOVA PET CAMPO GRANDE",
+        "category": "pet_shop",
+        "address": "ESTRADA CARVALHO RAMOS, 45303",
+        "neighborhood": "CAMPO GRANDE",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 79563388",
+        "website": null,
+        "email": "RPNCONTABILIDADE@GMAIL.COM",
+        "razao_social": "INOVA PET CAMPO GRANDE LTDA",
+        "porte": "ME",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": true,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 52,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte ME alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail cadastral com indicio de escritorio de contabilidade; priorizar telefone/WhatsApp ou validacao direta."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa.",
+        "Confirmar contato direto com responsavel da loja antes de envio comercial por e-mail."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": "Ola, equipe da INOVA PET CAMPO GRANDE! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (52) com canal de contato disponivel (e-mail com indicio de contabilidade)."
+  },
+  {
+    "dedup_key": "bicao racoes e pet shop ltda|travessa da brandura, 00527|vila da penha",
+    "lead": {
+      "place": {
+        "source": "local_file",
+        "source_id": "45824550000163",
+        "name": "BICAO RACOES E PET SHOP LTDA",
+        "category": "pet_shop",
+        "address": "TRAVESSA DA BRANDURA, 00527",
+        "neighborhood": "VILA DA PENHA",
+        "city": "RIO DE JANEIRO",
+        "phone": "+55 21 24829432",
+        "website": null,
+        "email": "SNFCONTABILIDADE@UOL.COM.BR",
+        "razao_social": "BICAO RACOES E PET SHOP LTDA",
+        "porte": "EPP",
+        "cnae_principal": "4789004",
+        "possible_accounting_email": true,
+        "latitude": null,
+        "longitude": null
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 52,
+      "observed_facts": [
+        "Categoria identificada como pet_shop.",
+        "Porte EPP alinhado ao perfil de pet shop independente/pequeno.",
+        "Cidade prioritaria (RIO DE JANEIRO) com aderencia logistica e base comprovada.",
+        "Telefone disponivel para contato direto/WhatsApp.",
+        "E-mail cadastral com indicio de escritorio de contabilidade; priorizar telefone/WhatsApp ou validacao direta."
+      ],
+      "inferred_opportunities": [
+        "Oferta de entrada acessivel com giro rapido e margem atrativa.",
+        "Confirmar contato direto com responsavel da loja antes de envio comercial por e-mail."
+      ],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "phone_or_whatsapp",
+      "draft_message": "Ola, equipe da BICAO RACOES E PET SHOP LTDA! Tudo bem? Sou da Pitucos Natural, trabalhamos com petiscos naturais artesanais para caes e gatos com foco em giro de balcao. Podemos enviar nosso catalogo e condicoes para RIO DE JANEIRO?"
+    },
+    "hitl_status": "approved_for_review",
+    "decision_reason": "Fit score adequado (52) com canal de contato disponivel (e-mail com indicio de contabilidade)."
+  }
+]
