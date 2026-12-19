@@ -1,1 +1,11 @@
-dedup_key,hitl_status,fit_score,name,category,neighborhood,recommended_channel,phone,website,emails,suggested_catalog,decision_reason,draft_message
+﻿name,category,neighborhood,city,phone,website,fit_score,recommended_channel,hitl_status,decision_reason,summary
+American Pet,pet_shop,Tijuca,Rio de Janeiro,,,42,none,needs_manual_check,Fit score 42 requer verificacao manual de fit ou contato.,
+OSM node 633485311,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+OSM node 634187613,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Reino Animal,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Animal Feliz,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Bicho & Cia,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Petz,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Carioca Pet,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Ração e água Fresca,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,
+Petz,pet_shop,,,,,30,none,discarded,Fit score baixo (30) sem canal de contato direto.,

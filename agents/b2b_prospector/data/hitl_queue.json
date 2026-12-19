@@ -1,1 +1,352 @@
-[]
+[
+  {
+    "dedup_key": "american pet|rua barão de mesquita, 181|tijuca",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/10902772705",
+        "name": "American Pet",
+        "category": "pet_shop",
+        "address": "Rua Barão de Mesquita, 181",
+        "neighborhood": "Tijuca",
+        "city": "Rio de Janeiro",
+        "phone": null,
+        "website": null,
+        "latitude": -22.9208439,
+        "longitude": -43.2315443
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 42,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "needs_manual_check",
+    "decision_reason": "Fit score 42 requer verificacao manual de fit ou contato."
+  },
+  {
+    "dedup_key": "osm node 633485311||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/633485311",
+        "name": "OSM node 633485311",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9134438,
+        "longitude": -43.2426191
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "osm node 634187613||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/634187613",
+        "name": "OSM node 634187613",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9201324,
+        "longitude": -43.2383575
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "reino animal||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/634187627",
+        "name": "Reino Animal",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9164095,
+        "longitude": -43.2401697
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "animal feliz||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/1446751797",
+        "name": "Animal Feliz",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9292053,
+        "longitude": -43.2434567
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "bicho & cia||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/2654514683",
+        "name": "Bicho & Cia",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9206713,
+        "longitude": -43.2397675
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "petz|rua teodoro da silva, 668|",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/3631633865",
+        "name": "Petz",
+        "category": "pet_shop",
+        "address": "Rua Teodoro da Silva, 668",
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9185291,
+        "longitude": -43.2514685
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "carioca pet|rua barão de cotegipe, 283|",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/3639549917",
+        "name": "Carioca Pet",
+        "category": "pet_shop",
+        "address": "Rua Barão de Cotegipe, 283",
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9181135,
+        "longitude": -43.2540092
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "ração e água fresca||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/6656164055",
+        "name": "Ração e água Fresca",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9285258,
+        "longitude": -43.2434745
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  },
+  {
+    "dedup_key": "petz||",
+    "lead": {
+      "place": {
+        "source": "overpass",
+        "source_id": "node/9510485728",
+        "name": "Petz",
+        "category": "pet_shop",
+        "address": null,
+        "neighborhood": null,
+        "city": null,
+        "phone": null,
+        "website": null,
+        "latitude": -22.9268709,
+        "longitude": -43.2391366
+      },
+      "status": "no_website",
+      "attempts": 0,
+      "error": null,
+      "website_data": null
+    },
+    "qualification": {
+      "fit_score": 30,
+      "observed_facts": [],
+      "inferred_opportunities": [],
+      "suggested_catalog": [
+        "petiscos naturais de giro rapido",
+        "display de balcao"
+      ],
+      "recommended_channel": "none",
+      "draft_message": ""
+    },
+    "hitl_status": "discarded",
+    "decision_reason": "Fit score baixo (30) sem canal de contato direto."
+  }
+]
